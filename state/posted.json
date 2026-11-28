@@ -33,7 +33,8 @@
     "OsaGCTUA1s0",
     "t5esXtxQWZQ",
     "BS98JmQ90dE",
-    "KWDjqRCvAtc"
+    "KWDjqRCvAtc",
+    "Wgaj_whTykE"
   ],
   "log": [
     {
@@ -620,7 +621,7 @@
       "youtube": "https://youtube.com/shorts/JguCQBNE-Zk",
       "yt_id": "JguCQBNE-Zk",
       "yt_uploaded": "2026-11-28T09:11:00.612366+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-11-28 11:30",
@@ -631,10 +632,25 @@
       "youtube": "https://youtube.com/shorts/liTZFoeoK18",
       "yt_id": "liTZFoeoK18",
       "yt_uploaded": "2026-11-28T09:30:26.182683+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgR8AySxjHZ/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4040275513790893727",
       "facebook": "https://www.facebook.com/reel/1161007779643778/",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-28 16:00",
+      "source_id": "Wgaj_whTykE",
+      "source_title": "MUNDOBASKET 1986: HELLAS - ARGENTINA 102-88 (TVE highlights)",
+      "title": "Η ΕΘΝΙΚΗ ΣΕ ΜΕΓΑΛΕΣ ΣΤΙΓΜΕΣ! 🇬🇷 ΕΛΛΑΔΑ – ARGENTINA 102-88 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/a3t5i8s5vgw",
+      "yt_id": "a3t5i8s5vgw",
+      "yt_uploaded": "2026-11-28T14:00:21.759249+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgSa3o-BN0I/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4040410534850665151",
+      "facebook": "https://www.facebook.com/reel/29181537071469538/",
       "errors": []
     }
   ]
