@@ -663,11 +663,23 @@
       "youtube": "https://youtube.com/shorts/q4O9RYEj0DU",
       "yt_id": "q4O9RYEj0DU",
       "yt_uploaded": "2026-11-28T19:00:25.937949+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgS9S4XxJRI/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4040561865544445939",
       "facebook": "https://www.facebook.com/reel/1457087402637883/",
       "errors": []
+    },
+    {
+      "slot": "show tota-fuT6HOut0Gg-4",
+      "kind": "show_short",
+      "source_id": "show:tota-fuT6HOut0Gg-4",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Η επίδραση Τζόζεφ-Φουρνιέ στον Ολυμπιακό | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/sAqloUfNV9A",
+      "yt_id": "sAqloUfNV9A",
+      "yt_uploaded": "2026-11-28T22:09:46.719063+00:00",
+      "yt_state": "pending"
     }
   ]
 }
