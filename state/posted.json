@@ -37,7 +37,8 @@
     "Wgaj_whTykE",
     "kA0pVwk20F8",
     "uom971k8e1o",
-    "DFLbqtb-2Co"
+    "DFLbqtb-2Co",
+    "3tnF2RutwEc"
   ],
   "log": [
     {
@@ -725,6 +726,21 @@
       "errors": [
         "Instagram: Instagram processing error: {'id': '18127517468515261', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
       ]
+    },
+    {
+      "slot": "2026-11-29 21:00",
+      "source_id": "3tnF2RutwEc",
+      "source_title": "1975-76 ΙΩΝΙΚΟΣ ΝΙΚΑΙΑΣ-ΠΑΝΑΘΗΝΑΙΚΟΣ 83-89",
+      "title": "ΡΕΤΡΟ ΜΠΑΣΚΕΤ! 📼 ΙΩΝΙΚΟΣ ΝΙΚΑΙΑΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 83-89 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/fb6eGv0V6GI",
+      "yt_id": "fb6eGv0V6GI",
+      "yt_uploaded": "2026-11-29T19:00:24.822895+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgViFSbgSp7/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4041286721059823760",
+      "facebook": "https://www.facebook.com/reel/1080999684952943/",
+      "errors": []
     }
   ]
 }
