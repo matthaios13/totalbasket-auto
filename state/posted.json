@@ -680,6 +680,18 @@
       "yt_id": "sAqloUfNV9A",
       "yt_uploaded": "2026-11-28T22:09:46.719063+00:00",
       "yt_state": "public"
+    },
+    {
+      "slot": "show total_euroleague-4",
+      "kind": "show_short",
+      "source_id": "show:total_euroleague-4",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Ολυμπιακός αντέχει σε όλα | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/e06nJjBk6pw",
+      "yt_id": "e06nJjBk6pw",
+      "yt_uploaded": "2026-11-29T09:04:55.440512+00:00",
+      "yt_state": "pending"
     }
   ]
 }
