@@ -36,7 +36,8 @@
     "KWDjqRCvAtc",
     "Wgaj_whTykE",
     "kA0pVwk20F8",
-    "uom971k8e1o"
+    "uom971k8e1o",
+    "DFLbqtb-2Co"
   ],
   "log": [
     {
@@ -703,11 +704,27 @@
       "youtube": "https://youtube.com/shorts/QUOrsHy7g7E",
       "yt_id": "QUOrsHy7g7E",
       "yt_uploaded": "2026-11-29T09:30:26.740043+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgUgxeuBYY2/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4040999483482709758",
       "facebook": "https://www.facebook.com/reel/1861651731502661/",
       "errors": []
+    },
+    {
+      "slot": "2026-11-29 16:00",
+      "source_id": "DFLbqtb-2Co",
+      "source_title": "Aris - Levski Sofia  90-66   Korac Cup  3/10/84",
+      "title": "ΕΥΡΩΠΑΪΚΗ ΒΡΑΔΙΑ! ✨ ΑΡΗΣ – LEVSKI SOFIA 90-66 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZBRsunq7m2U",
+      "yt_id": "ZBRsunq7m2U",
+      "yt_uploaded": "2026-11-29T14:02:29.388866+00:00",
+      "yt_state": "pending",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4041136274972138901",
+      "facebook": "https://www.facebook.com/reel/1811224550138985/",
+      "errors": [
+        "Instagram: Instagram processing error: {'id': '18127517468515261', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+      ]
     }
   ]
 }
