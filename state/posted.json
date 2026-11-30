@@ -40,7 +40,8 @@
     "DFLbqtb-2Co",
     "3tnF2RutwEc",
     "WozG1G7cX4w",
-    "w9aBhWREZFo"
+    "w9aBhWREZFo",
+    "N8nI-unrrAM"
   ],
   "log": [
     {
@@ -793,10 +794,25 @@
       "youtube": "https://youtube.com/shorts/1U1YYhq9T14",
       "yt_id": "1U1YYhq9T14",
       "yt_uploaded": "2026-11-30T14:00:33.261003+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgXkfCkokiP/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4041860245696742799",
       "facebook": "https://www.facebook.com/reel/1485449496852301/",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-30 21:00",
+      "source_id": "N8nI-unrrAM",
+      "source_title": "1981-82 ΠΑΟΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 63-65 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1981! 📼 ΠΑΟΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 63-65 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/FKtY39iOwKk",
+      "yt_id": "FKtY39iOwKk",
+      "yt_uploaded": "2026-11-30T19:00:25.323275+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgYG4qwRoXn/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4042011412057614938",
+      "facebook": "https://www.facebook.com/reel/1836741210869538/",
       "errors": []
     }
   ]
