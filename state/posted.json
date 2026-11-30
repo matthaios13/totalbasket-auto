@@ -38,7 +38,8 @@
     "kA0pVwk20F8",
     "uom971k8e1o",
     "DFLbqtb-2Co",
-    "3tnF2RutwEc"
+    "3tnF2RutwEc",
+    "WozG1G7cX4w"
   ],
   "log": [
     {
@@ -753,6 +754,22 @@
       "yt_id": "_9ZENaHaL8A",
       "yt_uploaded": "2026-11-30T09:26:13.309665+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-11-30 11:30",
+      "source_id": "WozG1G7cX4w",
+      "source_title": "1995-96 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 85-72",
+      "title": "ΝΤΕΡΜΠΙ ΑΠΟ ΤΑ ΠΑΛΙΑ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 85-72 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/sqxn0Swxb0c",
+      "yt_id": "sqxn0Swxb0c",
+      "yt_uploaded": "2026-11-30T09:30:29.540868+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgXFk99ps4n/",
+      "facebook": "https://www.facebook.com/reel/2575604926296199/",
+      "errors": [
+        "Instagram Story: Instagram processing error: {'id': '18127611755515261', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
+      ]
     }
   ]
 }
