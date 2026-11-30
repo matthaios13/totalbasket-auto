@@ -39,7 +39,8 @@
     "uom971k8e1o",
     "DFLbqtb-2Co",
     "3tnF2RutwEc",
-    "WozG1G7cX4w"
+    "WozG1G7cX4w",
+    "w9aBhWREZFo"
   ],
   "log": [
     {
@@ -753,7 +754,7 @@
       "youtube": "https://youtube.com/shorts/_9ZENaHaL8A",
       "yt_id": "_9ZENaHaL8A",
       "yt_uploaded": "2026-11-30T09:26:13.309665+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-11-30 11:30",
@@ -764,7 +765,7 @@
       "youtube": "https://youtube.com/shorts/sqxn0Swxb0c",
       "yt_id": "sqxn0Swxb0c",
       "yt_uploaded": "2026-11-30T09:30:29.540868+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgXFk99ps4n/",
       "facebook": "https://www.facebook.com/reel/2575604926296199/",
       "errors": [
@@ -781,7 +782,22 @@
       "youtube": "https://youtube.com/shorts/XCPx5oxjGuY",
       "yt_id": "XCPx5oxjGuY",
       "yt_uploaded": "2026-11-30T09:36:22.837957+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-11-30 16:00",
+      "source_id": "w9aBhWREZFo",
+      "source_title": "Αρης - Σιαουλιαϊ  85-67   Eurocup  15/12/09",
+      "title": "ΕΛΛΗΝΙΚΟ ΜΠΑΣΚΕΤ ΣΤΗΝ ΕΥΡΩΠΗ! 🏀 ΑΡΗΣ – ΣΙΑΟΥΛΙΑΙ 85-67 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/1U1YYhq9T14",
+      "yt_id": "1U1YYhq9T14",
+      "yt_uploaded": "2026-11-30T14:00:33.261003+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgXkfCkokiP/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4041860245696742799",
+      "facebook": "https://www.facebook.com/reel/1485449496852301/",
+      "errors": []
     }
   ]
 }
