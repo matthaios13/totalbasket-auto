@@ -741,6 +741,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4041286721059823760",
       "facebook": "https://www.facebook.com/reel/1080999684952943/",
       "errors": []
+    },
+    {
+      "slot": "show total_euroleague-6",
+      "kind": "show_short",
+      "source_id": "show:total_euroleague-6",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Μάθημα επιμονής από τον Ολυμπιακό | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/_9ZENaHaL8A",
+      "yt_id": "_9ZENaHaL8A",
+      "yt_uploaded": "2026-11-30T09:26:13.309665+00:00",
+      "yt_state": "pending"
     }
   ]
 }
