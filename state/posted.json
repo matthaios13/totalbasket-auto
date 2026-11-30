@@ -770,6 +770,18 @@
       "errors": [
         "Instagram Story: Instagram processing error: {'id': '18127611755515261', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
       ]
+    },
+    {
+      "slot": "show eurocup_zone-4",
+      "kind": "show_short",
+      "source_id": "show:eurocup_zone-4",
+      "source_title": "EUROCUP ZONE",
+      "title": "Δημητρίεβιτς: η πρώτη μεταγραφή του Ζήση | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/XCPx5oxjGuY",
+      "yt_id": "XCPx5oxjGuY",
+      "yt_uploaded": "2026-11-30T09:36:22.837957+00:00",
+      "yt_state": "pending"
     }
   ]
 }
