@@ -814,6 +814,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4042011412057614938",
       "facebook": "https://www.facebook.com/reel/1836741210869538/",
       "errors": []
+    },
+    {
+      "slot": "show total_euroleague-8",
+      "kind": "show_short",
+      "source_id": "show:total_euroleague-8",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Το ριμπάουντ είναι συλλογική δουλειά | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/YyMCTGerTpc",
+      "yt_id": "YyMCTGerTpc",
+      "yt_uploaded": "2026-12-01T09:03:51.611584+00:00",
+      "yt_state": "pending"
     }
   ]
 }
