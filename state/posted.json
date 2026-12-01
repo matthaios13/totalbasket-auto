@@ -42,7 +42,8 @@
     "WozG1G7cX4w",
     "w9aBhWREZFo",
     "N8nI-unrrAM",
-    "fVMqlDFADzo"
+    "fVMqlDFADzo",
+    "KDG7426Wga4"
   ],
   "log": [
     {
@@ -838,7 +839,7 @@
       "youtube": "https://youtube.com/shorts/YGx1MK7t17s",
       "yt_id": "YGx1MK7t17s",
       "yt_uploaded": "2026-12-01T09:13:55.363184+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-01 11:30",
@@ -849,10 +850,25 @@
       "youtube": "https://youtube.com/shorts/YQb2dnz_R_g",
       "yt_id": "YQb2dnz_R_g",
       "yt_uploaded": "2026-12-01T09:30:29.788445+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgZqXzWBgB1/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4042448998768173670",
       "facebook": "https://www.facebook.com/reel/2395042314597375/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 16:00",
+      "source_id": "KDG7426Wga4",
+      "source_title": "ΑΕΚ-ΑΡΗΣ 71-68 Πρωταθλημα 1991-92 part 2",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΑΕΚ – ΑΡΗΣ 71-68 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/eOAE5NQRW7E",
+      "yt_id": "eOAE5NQRW7E",
+      "yt_uploaded": "2026-12-01T14:00:25.652264+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgaJQqgB1mE/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4042584679877077679",
+      "facebook": "https://www.facebook.com/reel/1553266696681298/",
       "errors": []
     }
   ]
