@@ -43,7 +43,8 @@
     "w9aBhWREZFo",
     "N8nI-unrrAM",
     "fVMqlDFADzo",
-    "KDG7426Wga4"
+    "KDG7426Wga4",
+    "LfklpOgXWeg"
   ],
   "log": [
     {
@@ -865,10 +866,25 @@
       "youtube": "https://youtube.com/shorts/eOAE5NQRW7E",
       "yt_id": "eOAE5NQRW7E",
       "yt_uploaded": "2026-12-01T14:00:25.652264+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgaJQqgB1mE/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4042584679877077679",
       "facebook": "https://www.facebook.com/reel/1553266696681298/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 21:00",
+      "source_id": "LfklpOgXWeg",
+      "source_title": "Αρης - Ναπολι 80-72 10η Euroleague 3-1-07",
+      "title": "ΕΥΡΩΠΑΪΚΗ ΒΡΑΔΙΑ! ✨ ΑΡΗΣ – ΝΑΠΟΛΙ 80-72 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/XcE--2VbYeA",
+      "yt_id": "XcE--2VbYeA",
+      "yt_uploaded": "2026-12-01T19:00:28.441393+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgarmVZNYmv/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4042735959354421015",
+      "facebook": "https://www.facebook.com/reel/2526464694555615/",
       "errors": []
     }
   ]
