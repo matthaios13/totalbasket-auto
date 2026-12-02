@@ -886,6 +886,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4042735959354421015",
       "facebook": "https://www.facebook.com/reel/2526464694555615/",
       "errors": []
+    },
+    {
+      "slot": "show tota-fuT6HOut0Gg-2",
+      "kind": "show_short",
+      "source_id": "show:tota-fuT6HOut0Gg-2",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Τζόζεφ μοιάζει 10 χρόνια νεότερος | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/2w4nadPFUyk",
+      "yt_id": "2w4nadPFUyk",
+      "yt_uploaded": "2026-12-02T09:07:48.038164+00:00",
+      "yt_state": "pending"
     }
   ]
 }
