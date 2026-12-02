@@ -45,7 +45,8 @@
     "fVMqlDFADzo",
     "KDG7426Wga4",
     "LfklpOgXWeg",
-    "ndrOxWD-ioA"
+    "ndrOxWD-ioA",
+    "OR0sap8Y1_8"
   ],
   "log": [
     {
@@ -910,7 +911,7 @@
       "youtube": "https://youtube.com/shorts/YxaSQ53udFM",
       "yt_id": "YxaSQ53udFM",
       "yt_uploaded": "2026-12-02T09:17:58.275954+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-02 11:30",
@@ -921,10 +922,25 @@
       "youtube": "https://youtube.com/shorts/jiJ60LwFk7Q",
       "yt_id": "jiJ60LwFk7Q",
       "yt_uploaded": "2026-12-02T09:30:28.821115+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgcPKkgyhrm/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4043173683072473026",
       "facebook": "https://www.facebook.com/reel/1510580690935640/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 16:00",
+      "source_id": "OR0sap8Y1_8",
+      "source_title": "2004-05 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 71-87",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΑΕΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 71-87 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Nv9TCbYYxPU",
+      "yt_id": "Nv9TCbYYxPU",
+      "yt_uploaded": "2026-12-02T14:00:28.721537+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgcuFfWIUQ5/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4043309661978538845",
+      "facebook": "https://www.facebook.com/reel/1725623205574940/",
       "errors": []
     }
   ]
