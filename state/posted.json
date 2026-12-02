@@ -46,7 +46,8 @@
     "KDG7426Wga4",
     "LfklpOgXWeg",
     "ndrOxWD-ioA",
-    "OR0sap8Y1_8"
+    "OR0sap8Y1_8",
+    "J8eyi9TGfk4"
   ],
   "log": [
     {
@@ -937,10 +938,25 @@
       "youtube": "https://youtube.com/shorts/Nv9TCbYYxPU",
       "yt_id": "Nv9TCbYYxPU",
       "yt_uploaded": "2026-12-02T14:00:28.721537+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgcuFfWIUQ5/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4043309661978538845",
       "facebook": "https://www.facebook.com/reel/1725623205574940/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 21:00",
+      "source_id": "J8eyi9TGfk4",
+      "source_title": "Aris - Carrera Venezia  85-86  21/1/81  Korac Cup  (Ηighlights) ΕΡΤ",
+      "title": "ΕΥΡΩΠΑΪΚΗ ΒΡΑΔΙΑ! ✨ ΑΡΗΣ – CARRERA VENEZIA 85-86 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/dohzZ0gvl3Q",
+      "yt_id": "dohzZ0gvl3Q",
+      "yt_uploaded": "2026-12-02T19:00:42.488109+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgdQbEKMq1h/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4043460871160467702",
+      "facebook": "https://www.facebook.com/reel/1715600720136258/",
       "errors": []
     }
   ]
