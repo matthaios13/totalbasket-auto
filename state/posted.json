@@ -953,11 +953,23 @@
       "youtube": "https://youtube.com/shorts/dohzZ0gvl3Q",
       "yt_id": "dohzZ0gvl3Q",
       "yt_uploaded": "2026-12-02T19:00:42.488109+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgdQbEKMq1h/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4043460871160467702",
       "facebook": "https://www.facebook.com/reel/1715600720136258/",
       "errors": []
+    },
+    {
+      "slot": "show tota-fuT6HOut0Gg-5",
+      "kind": "show_short",
+      "source_id": "show:tota-fuT6HOut0Gg-5",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Παναθηναϊκός θα πάει ψηλά! | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/iGFUHaUO6O8",
+      "yt_id": "iGFUHaUO6O8",
+      "yt_uploaded": "2026-12-03T07:19:11.999616+00:00",
+      "yt_state": "pending"
     }
   ]
 }
