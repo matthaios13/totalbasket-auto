@@ -49,7 +49,8 @@
     "OR0sap8Y1_8",
     "J8eyi9TGfk4",
     "sw1_nq04zBA",
-    "KtdOdDho1y4"
+    "KtdOdDho1y4",
+    "2zVqPWB2cuA"
   ],
   "log": [
     {
@@ -1009,10 +1010,25 @@
       "youtube": "https://youtube.com/shorts/i4debwjFVNQ",
       "yt_id": "i4debwjFVNQ",
       "yt_uploaded": "2026-12-03T14:00:30.039361+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgfS6ylhYk0/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4044034973835757527",
       "facebook": "https://www.facebook.com/reel/1854928185633495/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 21:00",
+      "source_id": "2zVqPWB2cuA",
+      "source_title": "AEK-ΠΑΟΚ 87-68 1973-74",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΑΕΚ – ΠΑΟΚ 87-68 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/7gKe0EYX-aM",
+      "yt_id": "7gKe0EYX-aM",
+      "yt_uploaded": "2026-12-03T19:00:31.651579+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgf1MurhfG-/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4044185828723019144",
+      "facebook": "https://www.facebook.com/reel/2241526880042194/",
       "errors": []
     }
   ]
