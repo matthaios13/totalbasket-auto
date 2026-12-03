@@ -47,7 +47,8 @@
     "LfklpOgXWeg",
     "ndrOxWD-ioA",
     "OR0sap8Y1_8",
-    "J8eyi9TGfk4"
+    "J8eyi9TGfk4",
+    "sw1_nq04zBA"
   ],
   "log": [
     {
@@ -969,7 +970,7 @@
       "youtube": "https://youtube.com/shorts/iGFUHaUO6O8",
       "yt_id": "iGFUHaUO6O8",
       "yt_uploaded": "2026-12-03T07:19:11.999616+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-fuT6HOut0Gg-6",
@@ -981,7 +982,22 @@
       "youtube": "https://youtube.com/shorts/ikoun7NgMjU",
       "yt_id": "ikoun7NgMjU",
       "yt_uploaded": "2026-12-03T07:29:23.980842+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-03 11:30",
+      "source_id": "sw1_nq04zBA",
+      "source_title": "1978-79 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 79-72 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΕΛΙΚΟΣ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 79-72 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZpdG3IlEltc",
+      "yt_id": "ZpdG3IlEltc",
+      "yt_uploaded": "2026-12-03T09:30:27.923919+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgez9STy_Pk/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4043898359613186108",
+      "facebook": "https://www.facebook.com/reel/2938469383189841/",
+      "errors": []
     }
   ]
 }
