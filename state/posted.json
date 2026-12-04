@@ -51,7 +51,8 @@
     "sw1_nq04zBA",
     "KtdOdDho1y4",
     "2zVqPWB2cuA",
-    "YeGEEeJbvQ8"
+    "YeGEEeJbvQ8",
+    "Eenly-ZstWc"
   ],
   "log": [
     {
@@ -1065,10 +1066,25 @@
       "youtube": "https://youtube.com/shorts/6xRRwgQOTCE",
       "yt_id": "6xRRwgQOTCE",
       "yt_uploaded": "2026-12-04T09:34:14.108160+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DghZL3YO5Hq/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4044625306156419323",
       "facebook": "https://www.facebook.com/reel/1204521705433000/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-04 16:00",
+      "source_id": "Eenly-ZstWc",
+      "source_title": "Απόλλων Πατρών - Άρης  65-73  23η  19/3/16  Nova",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΟ ΤΟ ΜΑΤΣ; 📼 ΑΠΟΛΛΩΝ ΠΑΤΡΑΣ – ΑΡΗΣ 65-73 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/cxv409Ipi7w",
+      "yt_id": "cxv409Ipi7w",
+      "yt_uploaded": "2026-12-04T14:00:27.415642+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgh3sc0PmKM/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4044759546503916288",
+      "facebook": "https://www.facebook.com/reel/1387637743296756/",
       "errors": []
     }
   ]
