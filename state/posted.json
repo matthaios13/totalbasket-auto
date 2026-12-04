@@ -50,7 +50,8 @@
     "J8eyi9TGfk4",
     "sw1_nq04zBA",
     "KtdOdDho1y4",
-    "2zVqPWB2cuA"
+    "2zVqPWB2cuA",
+    "YeGEEeJbvQ8"
   ],
   "log": [
     {
@@ -1041,7 +1042,7 @@
       "youtube": "https://youtube.com/shorts/Bi9CuiPtiX4",
       "yt_id": "Bi9CuiPtiX4",
       "yt_uploaded": "2026-12-04T06:56:48.364886+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-fuT6HOut0Gg-8",
@@ -1053,7 +1054,22 @@
       "youtube": "https://youtube.com/shorts/DYaHmwtdAXM",
       "yt_id": "DYaHmwtdAXM",
       "yt_uploaded": "2026-12-04T07:07:25.636098+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-04 11:30",
+      "source_id": "YeGEEeJbvQ8",
+      "source_title": "Αρης-Εφες Πιλσεν 67-64  Euroleague 28/11/07",
+      "title": "ΕΛΛΗΝΙΚΟ ΜΠΑΣΚΕΤ ΣΤΗΝ ΕΥΡΩΠΗ! 🏀 ΑΡΗΣ – ΕΦΕΣ ΠΙΛΣΕΝ 67-64 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/6xRRwgQOTCE",
+      "yt_id": "6xRRwgQOTCE",
+      "yt_uploaded": "2026-12-04T09:34:14.108160+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DghZL3YO5Hq/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4044625306156419323",
+      "facebook": "https://www.facebook.com/reel/1204521705433000/",
+      "errors": []
     }
   ]
 }
