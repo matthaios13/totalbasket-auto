@@ -1025,11 +1025,23 @@
       "youtube": "https://youtube.com/shorts/7gKe0EYX-aM",
       "yt_id": "7gKe0EYX-aM",
       "yt_uploaded": "2026-12-03T19:00:31.651579+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgf1MurhfG-/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4044185828723019144",
       "facebook": "https://www.facebook.com/reel/2241526880042194/",
       "errors": []
+    },
+    {
+      "slot": "show tota-fuT6HOut0Gg-7",
+      "kind": "show_short",
+      "source_id": "show:tota-fuT6HOut0Gg-7",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Το πιο δύσκολο παιχνίδι του Παναθηναϊκού | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/Bi9CuiPtiX4",
+      "yt_id": "Bi9CuiPtiX4",
+      "yt_uploaded": "2026-12-04T06:56:48.364886+00:00",
+      "yt_state": "pending"
     }
   ]
 }
