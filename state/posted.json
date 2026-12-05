@@ -54,7 +54,8 @@
     "YeGEEeJbvQ8",
     "Eenly-ZstWc",
     "YOaNOOqqYiU",
-    "3_PGXrLcIro"
+    "3_PGXrLcIro",
+    "7IA_pPaKLRQ"
   ],
   "log": [
     {
@@ -1113,10 +1114,25 @@
       "youtube": "https://youtube.com/shorts/g9CN4a22o6E",
       "yt_id": "g9CN4a22o6E",
       "yt_uploaded": "2026-12-05T09:30:22.499638+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgj9ieohNTS/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4045348124741726285",
       "facebook": "https://www.facebook.com/reel/1197712489258884/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 16:00",
+      "source_id": "7IA_pPaKLRQ",
+      "source_title": "1982-83 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 72-62 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1982! 📼 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 72-62 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ebal0V_C1Yo",
+      "yt_id": "ebal0V_C1Yo",
+      "yt_uploaded": "2026-12-05T14:04:11.730086+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgkc34Yhbgr/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4045485960070094224",
+      "facebook": "https://www.facebook.com/reel/3252914828251153/",
       "errors": []
     }
   ]
