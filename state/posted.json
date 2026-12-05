@@ -55,7 +55,8 @@
     "Eenly-ZstWc",
     "YOaNOOqqYiU",
     "3_PGXrLcIro",
-    "7IA_pPaKLRQ"
+    "7IA_pPaKLRQ",
+    "Lml95yELOcw"
   ],
   "log": [
     {
@@ -1145,7 +1146,22 @@
       "youtube": "https://youtube.com/shorts/jcCV0eUHzZk",
       "yt_id": "jcCV0eUHzZk",
       "yt_uploaded": "2026-12-05T17:58:20.533363+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-05 21:00",
+      "source_id": "Lml95yELOcw",
+      "source_title": "2007-08 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 81-79 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΕΛΙΚΟΣ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 81-79 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/sWXawsDMMkg",
+      "yt_id": "sWXawsDMMkg",
+      "yt_uploaded": "2026-12-05T19:00:25.486640+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgk-xiqtxYS/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4045635112931450106",
+      "facebook": "https://www.facebook.com/reel/1814643113197018/",
+      "errors": []
     }
   ]
 }
