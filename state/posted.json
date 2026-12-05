@@ -1157,11 +1157,23 @@
       "youtube": "https://youtube.com/shorts/sWXawsDMMkg",
       "yt_id": "sWXawsDMMkg",
       "yt_uploaded": "2026-12-05T19:00:25.486640+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgk-xiqtxYS/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4045635112931450106",
       "facebook": "https://www.facebook.com/reel/1814643113197018/",
       "errors": []
+    },
+    {
+      "slot": "show tota-29GlGsR5U9U-3",
+      "kind": "show_short",
+      "source_id": "show:tota-29GlGsR5U9U-3",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Το τρίτο δεκάλεπτο που έκρινε το παιχνίδι | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/OpTRv-A-XWk",
+      "yt_id": "OpTRv-A-XWk",
+      "yt_uploaded": "2026-12-05T22:00:46.092250+00:00",
+      "yt_state": "pending"
     }
   ]
 }
