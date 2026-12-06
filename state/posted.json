@@ -56,7 +56,8 @@
     "YOaNOOqqYiU",
     "3_PGXrLcIro",
     "7IA_pPaKLRQ",
-    "Lml95yELOcw"
+    "Lml95yELOcw",
+    "uL_PW1CRNHs"
   ],
   "log": [
     {
@@ -1185,7 +1186,22 @@
       "youtube": "https://youtube.com/shorts/o4sUEh1-V_Y",
       "yt_id": "o4sUEh1-V_Y",
       "yt_uploaded": "2026-12-06T07:57:40.151264+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-06 11:30",
+      "source_id": "uL_PW1CRNHs",
+      "source_title": "1976-77 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 100-95",
+      "title": "ΝΤΕΡΜΠΙ ΑΠΟ ΤΑ ΠΑΛΙΑ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΕΚ 100-95 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/MhsbS_oqk30",
+      "yt_id": "MhsbS_oqk30",
+      "yt_uploaded": "2026-12-06T09:30:24.263559+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgmiVX2JCgi/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4046072645253276104",
+      "facebook": "https://www.facebook.com/reel/1007534795249438/",
+      "errors": []
     }
   ]
 }
