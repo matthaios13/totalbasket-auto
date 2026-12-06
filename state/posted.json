@@ -57,7 +57,8 @@
     "3_PGXrLcIro",
     "7IA_pPaKLRQ",
     "Lml95yELOcw",
-    "uL_PW1CRNHs"
+    "uL_PW1CRNHs",
+    "4iG5dzTbIhw"
   ],
   "log": [
     {
@@ -1197,10 +1198,25 @@
       "youtube": "https://youtube.com/shorts/MhsbS_oqk30",
       "yt_id": "MhsbS_oqk30",
       "yt_uploaded": "2026-12-06T09:30:24.263559+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgmiVX2JCgi/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4046072645253276104",
       "facebook": "https://www.facebook.com/reel/1007534795249438/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-06 16:00",
+      "source_id": "4iG5dzTbIhw",
+      "source_title": "Mαλαγα - Αρης 76-74 Euroleague Top-16 21/2/07",
+      "title": "ΕΛΛΗΝΙΚΟ ΜΠΑΣΚΕΤ ΣΤΗΝ ΕΥΡΩΠΗ! 🏀 ΜΑΛΑΓΑ – ΑΡΗΣ 76-74 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/RNe_2ClSpAw",
+      "yt_id": "RNe_2ClSpAw",
+      "yt_uploaded": "2026-12-06T14:00:25.252163+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgnBPkkCSzj/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4046208906983971767",
+      "facebook": "https://www.facebook.com/reel/1674858934119172/",
       "errors": []
     }
   ]
