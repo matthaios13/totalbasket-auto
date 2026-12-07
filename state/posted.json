@@ -1245,6 +1245,18 @@
       "youtube": "https://youtube.com/shorts/8i8TI5hBna0",
       "yt_id": "8i8TI5hBna0",
       "yt_uploaded": "2026-12-07T07:30:45.980821+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show tota-29GlGsR5U9U-5",
+      "kind": "show_short",
+      "source_id": "show:tota-29GlGsR5U9U-5",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Χουάντσο και το κλίμα του Παναθηναϊκού | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/_fBYDMVLUpo",
+      "yt_id": "_fBYDMVLUpo",
+      "yt_uploaded": "2026-12-07T09:05:07.804379+00:00",
       "yt_state": "pending"
     }
   ]
