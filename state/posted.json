@@ -1234,6 +1234,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4046360019527401512",
       "facebook": "https://www.facebook.com/reel/1176738698155663/",
       "errors": []
+    },
+    {
+      "slot": "show tota-29GlGsR5U9U-8",
+      "kind": "show_short",
+      "source_id": "show:tota-29GlGsR5U9U-8",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Πώς ο Ολυμπιακός θα παίξει στο ντέρμπι | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/8i8TI5hBna0",
+      "yt_id": "8i8TI5hBna0",
+      "yt_uploaded": "2026-12-07T07:30:45.980821+00:00",
+      "yt_state": "pending"
     }
   ]
 }
