@@ -60,7 +60,8 @@
     "uL_PW1CRNHs",
     "4iG5dzTbIhw",
     "YhgkRp4L_Sw",
-    "pYm8S3_KMlk"
+    "pYm8S3_KMlk",
+    "e-xW5-60FCI"
   ],
   "log": [
     {
@@ -1269,10 +1270,25 @@
       "youtube": "https://youtube.com/shorts/wTrrkrMYCSc",
       "yt_id": "wTrrkrMYCSc",
       "yt_uploaded": "2026-12-07T09:30:28.979019+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgpHJFrCENu/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4046797653949166562",
       "facebook": "https://www.facebook.com/reel/1874389530677065/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 16:00",
+      "source_id": "e-xW5-60FCI",
+      "source_title": "Aris - Jugoplastika Split 87-83  14/1/81 Korac (highlights) ΕΡΤ",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΟ 1980! 📼 ΑΡΗΣ – JUGOPLASTIKA SPLIT 87-83 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/pz9MNzyJL_8",
+      "yt_id": "pz9MNzyJL_8",
+      "yt_uploaded": "2026-12-07T14:00:26.133481+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgpmCGShkEY/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4046934180675130716",
+      "facebook": "https://www.facebook.com/reel/1670704497843762/",
       "errors": []
     }
   ]
