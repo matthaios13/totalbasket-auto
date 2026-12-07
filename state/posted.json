@@ -61,7 +61,8 @@
     "4iG5dzTbIhw",
     "YhgkRp4L_Sw",
     "pYm8S3_KMlk",
-    "e-xW5-60FCI"
+    "e-xW5-60FCI",
+    "kZKWzdEZhyc"
   ],
   "log": [
     {
@@ -1285,10 +1286,25 @@
       "youtube": "https://youtube.com/shorts/pz9MNzyJL_8",
       "yt_id": "pz9MNzyJL_8",
       "yt_uploaded": "2026-12-07T14:00:26.133481+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgpmCGShkEY/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4046934180675130716",
       "facebook": "https://www.facebook.com/reel/1670704497843762/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 21:00",
+      "source_id": "kZKWzdEZhyc",
+      "source_title": "2008-09 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 80-70 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΟΤΕ ΠΟΥ ΚΡΙΘΗΚΕ ΤΟ ΤΡΟΠΑΙΟ! 🏆 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 80-70 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/wjMpxiNXQJM",
+      "yt_id": "wjMpxiNXQJM",
+      "yt_uploaded": "2026-12-07T19:00:29.125518+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgqIXwVh9Um/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4047084994240308103",
+      "facebook": "https://www.facebook.com/reel/1472020940963949/",
       "errors": []
     }
   ]
