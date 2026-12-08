@@ -63,7 +63,8 @@
     "pYm8S3_KMlk",
     "e-xW5-60FCI",
     "kZKWzdEZhyc",
-    "eExQ4gTl9rY"
+    "eExQ4gTl9rY",
+    "LxhxOsKueRw"
   ],
   "log": [
     {
@@ -1353,10 +1354,25 @@
       "youtube": "https://youtube.com/shorts/bK4iK6eTIBo",
       "yt_id": "bK4iK6eTIBo",
       "yt_uploaded": "2026-12-08T09:30:29.943319+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgrr-pdtLsb/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4047522708378679141",
       "facebook": "https://www.facebook.com/reel/1141394438698354/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-08 16:00",
+      "source_id": "LxhxOsKueRw",
+      "source_title": "Άεκ  - Άρης 74-83  8η 28/11/15  ΕΡΤ HD",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΑΕΚ – ΑΡΗΣ 74-83 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/f6Zxr7ZnViI",
+      "yt_id": "f6Zxr7ZnViI",
+      "yt_uploaded": "2026-12-08T14:00:27.875613+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgsK10BI65I/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4047658485623982290",
+      "facebook": "https://www.facebook.com/reel/40639185672393202/",
       "errors": []
     }
   ]
