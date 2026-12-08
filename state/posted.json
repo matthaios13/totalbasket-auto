@@ -62,7 +62,8 @@
     "YhgkRp4L_Sw",
     "pYm8S3_KMlk",
     "e-xW5-60FCI",
-    "kZKWzdEZhyc"
+    "kZKWzdEZhyc",
+    "eExQ4gTl9rY"
   ],
   "log": [
     {
@@ -1341,7 +1342,22 @@
       "youtube": "https://youtube.com/shorts/XISbv96zgDo",
       "yt_id": "XISbv96zgDo",
       "yt_uploaded": "2026-12-08T07:58:26.713405+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-08 11:30",
+      "source_id": "eExQ4gTl9rY",
+      "source_title": "2002-03 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΡΗΣ Θ.  81-76 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΕΛΙΚΟΣ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 81-76 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/bK4iK6eTIBo",
+      "yt_id": "bK4iK6eTIBo",
+      "yt_uploaded": "2026-12-08T09:30:29.943319+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgrr-pdtLsb/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4047522708378679141",
+      "facebook": "https://www.facebook.com/reel/1141394438698354/",
+      "errors": []
     }
   ]
 }
