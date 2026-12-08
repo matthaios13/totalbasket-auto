@@ -1317,7 +1317,7 @@
       "youtube": "https://youtube.com/shorts/AhyOjpRyeYc",
       "yt_id": "AhyOjpRyeYc",
       "yt_uploaded": "2026-12-08T06:56:50.182809+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-29GlGsR5U9U-7",
@@ -1329,6 +1329,18 @@
       "youtube": "https://youtube.com/shorts/PlsqJxq8G88",
       "yt_id": "PlsqJxq8G88",
       "yt_uploaded": "2026-12-08T07:06:56.420043+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show tbgu-gist-teaser",
+      "kind": "show_short",
+      "source_id": "show:tbgu-gist-teaser",
+      "source_title": "TOTAL GUESTS",
+      "title": "JAMES GIST: «Είμαι πάντα Παναθηναϊκός!» 🍀 Έρχεται Πέμπτη 14:00 #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/XISbv96zgDo",
+      "yt_id": "XISbv96zgDo",
+      "yt_uploaded": "2026-12-08T07:58:26.713405+00:00",
       "yt_state": "pending"
     }
   ]
