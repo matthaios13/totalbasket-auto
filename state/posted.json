@@ -66,7 +66,8 @@
     "eExQ4gTl9rY",
     "LxhxOsKueRw",
     "_Bf7_3Q9Spc",
-    "N45stvYGuV0"
+    "N45stvYGuV0",
+    "TVs-p-sVHAk"
   ],
   "log": [
     {
@@ -1401,10 +1402,25 @@
       "youtube": "https://youtube.com/shorts/Gb6smZg5L-U",
       "yt_id": "Gb6smZg5L-U",
       "yt_uploaded": "2026-12-09T09:30:25.911874+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DguQuQJOtH5/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4048247189867528538",
       "facebook": "https://www.facebook.com/reel/1166711072727279/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 16:00",
+      "source_id": "TVs-p-sVHAk",
+      "source_title": "Άρης - Παοκ 89-84 3/5/89 (Σούμποτιτς, 7 τρίποντα στο Α'ημίχρονο)",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΑΡΗΣ – ΠΑΟΚ 89-84 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/etF3eIcZtOI",
+      "yt_id": "etF3eIcZtOI",
+      "yt_uploaded": "2026-12-09T14:00:36.219989+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DguvpKcMrwf/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4048383424346214007",
+      "facebook": "https://www.facebook.com/reel/1465110455797719/",
       "errors": []
     }
   ]
