@@ -67,7 +67,8 @@
     "LxhxOsKueRw",
     "_Bf7_3Q9Spc",
     "N45stvYGuV0",
-    "TVs-p-sVHAk"
+    "TVs-p-sVHAk",
+    "CcOrfjtKYXc"
   ],
   "log": [
     {
@@ -1417,10 +1418,25 @@
       "youtube": "https://youtube.com/shorts/etF3eIcZtOI",
       "yt_id": "etF3eIcZtOI",
       "yt_uploaded": "2026-12-09T14:00:36.219989+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DguvpKcMrwf/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4048383424346214007",
       "facebook": "https://www.facebook.com/reel/1465110455797719/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 21:00",
+      "source_id": "CcOrfjtKYXc",
+      "source_title": "Aris - Alba Berlin  97-80  ULEB CUP  13/12/05",
+      "title": "ΕΛΛΗΝΙΚΟ ΜΠΑΣΚΕΤ ΣΤΗΝ ΕΥΡΩΠΗ! 🏀 ΑΡΗΣ – ALBA BERLIN 97-80 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/CWTgbtgrFi4",
+      "yt_id": "CWTgbtgrFi4",
+      "yt_uploaded": "2026-12-09T19:00:23.706459+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgvR9DYKcrG/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4048534305243257799",
+      "facebook": "https://www.facebook.com/reel/2930092947376772/",
       "errors": []
     }
   ]
