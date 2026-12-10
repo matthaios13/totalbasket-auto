@@ -69,7 +69,8 @@
     "N45stvYGuV0",
     "TVs-p-sVHAk",
     "CcOrfjtKYXc",
-    "gSkU9TrEy7k"
+    "gSkU9TrEy7k",
+    "KtvKCKlmJJg"
   ],
   "log": [
     {
@@ -1465,7 +1466,22 @@
       "youtube": "https://youtube.com/shorts/vOfMzGRgY9g",
       "yt_id": "vOfMzGRgY9g",
       "yt_uploaded": "2026-12-10T10:39:55.570665+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-10 16:00",
+      "source_id": "KtvKCKlmJJg",
+      "source_title": "1992-93 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΡΗΣ Θ. 96-89 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΕΛΙΚΟΣ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 96-89 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/XW6JrAIIIKk",
+      "yt_id": "XW6JrAIIIKk",
+      "yt_uploaded": "2026-12-10T14:00:31.736626+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgxUclDyiXX/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4049108222121916433",
+      "facebook": "https://www.facebook.com/reel/1847396429641036/",
+      "errors": []
     }
   ]
 }
