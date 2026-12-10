@@ -1494,7 +1494,7 @@
       "youtube": "https://youtube.com/shorts/5wlAZ4wy0RY",
       "yt_id": "5wlAZ4wy0RY",
       "yt_uploaded": "2026-12-10T18:41:07.092313+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tg-gist-c3-20261210",
@@ -1506,7 +1506,7 @@
       "youtube": "https://youtube.com/shorts/ze1dOGrw1U8",
       "yt_id": "ze1dOGrw1U8",
       "yt_uploaded": "2026-12-10T18:46:35.511134+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-10 21:00",
@@ -1517,11 +1517,23 @@
       "youtube": "https://youtube.com/shorts/Siay3bX_Bww",
       "yt_id": "Siay3bX_Bww",
       "yt_uploaded": "2026-12-10T19:00:27.093767+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgx2v9kJSb2/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4049258821598924461",
       "facebook": "https://www.facebook.com/reel/2270854927152112/",
       "errors": []
+    },
+    {
+      "slot": "show tota-o-6E4KxLXRI-3",
+      "kind": "show_short",
+      "source_id": "show:tota-o-6E4KxLXRI-3",
+      "source_title": "EUROCUP ZONE",
+      "title": "ΠΑΟΚ - Ολυμπιακός: έχει καλές πιθανότητες | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/WJrHa0ccZKU",
+      "yt_id": "WJrHa0ccZKU",
+      "yt_uploaded": "2026-12-10T22:47:18.566849+00:00",
+      "yt_state": "pending"
     }
   ]
 }
