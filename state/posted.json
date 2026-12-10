@@ -1477,11 +1477,23 @@
       "youtube": "https://youtube.com/shorts/XW6JrAIIIKk",
       "yt_id": "XW6JrAIIIKk",
       "yt_uploaded": "2026-12-10T14:00:31.736626+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgxUclDyiXX/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4049108222121916433",
       "facebook": "https://www.facebook.com/reel/1847396429641036/",
       "errors": []
+    },
+    {
+      "slot": "show tg-gist-c1-20261210",
+      "kind": "show_short",
+      "source_id": "show:tg-gist-c1-20261210",
+      "source_title": "TOTAL_GUESTS",
+      "title": "Ο Παναθηναϊκός είναι κομμάτι μου 💚 | Total Guests #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/5wlAZ4wy0RY",
+      "yt_id": "5wlAZ4wy0RY",
+      "yt_uploaded": "2026-12-10T18:41:07.092313+00:00",
+      "yt_state": "pending"
     }
   ]
 }
