@@ -73,7 +73,8 @@
     "KtvKCKlmJJg",
     "rBrujwCRmFI",
     "NIWXVgNjqRM",
-    "S6EYgVxiwkI"
+    "S6EYgVxiwkI",
+    "FssYSBUzBoc"
   ],
   "log": [
     {
@@ -1573,10 +1574,25 @@
       "youtube": "https://youtube.com/shorts/TPBiGja1T54",
       "yt_id": "TPBiGja1T54",
       "yt_uploaded": "2026-12-11T14:05:49.212554+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgz51IOMZ3i/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4049835433675592622",
       "facebook": "https://www.facebook.com/reel/2209786853082208/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 21:00",
+      "source_id": "FssYSBUzBoc",
+      "source_title": "Παοκ - Άρης 77-78 15η 7/2/15   NEΡΙΤ",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΟΚ – ΑΡΗΣ 77-78 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/rw_7JrIeges",
+      "yt_id": "rw_7JrIeges",
+      "yt_uploaded": "2026-12-11T19:00:42.832278+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg0blHUzx7S/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4049984053422484447",
+      "facebook": "https://www.facebook.com/reel/1783490716081919/",
       "errors": []
     }
   ]
