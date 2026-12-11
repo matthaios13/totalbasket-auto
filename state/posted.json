@@ -72,7 +72,8 @@
     "gSkU9TrEy7k",
     "KtvKCKlmJJg",
     "rBrujwCRmFI",
-    "NIWXVgNjqRM"
+    "NIWXVgNjqRM",
+    "S6EYgVxiwkI"
   ],
   "log": [
     {
@@ -1557,10 +1558,25 @@
       "youtube": "https://youtube.com/shorts/38xmlqE3Y4E",
       "yt_id": "38xmlqE3Y4E",
       "yt_uploaded": "2026-12-11T09:30:37.510887+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgzaVonq2Eu/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4049696906833262163",
       "facebook": "https://www.facebook.com/reel/30060816026858429/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 16:00",
+      "source_id": "S6EYgVxiwkI",
+      "source_title": "Άρης - Αμπελόκηποι  73-70  10η  1995-96",
+      "title": "ΑΠΟ ΤΟ ΑΡΧΕΙΟ ΤΟΥ ΕΛΛΗΝΙΚΟΥ ΜΠΑΣΚΕΤ! 🏀 ΑΡΗΣ – ΑΜΠΕΛΟΚΗΠΟΙ 73-70 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/TPBiGja1T54",
+      "yt_id": "TPBiGja1T54",
+      "yt_uploaded": "2026-12-11T14:05:49.212554+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgz51IOMZ3i/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4049835433675592622",
+      "facebook": "https://www.facebook.com/reel/2209786853082208/",
       "errors": []
     }
   ]
