@@ -1589,11 +1589,23 @@
       "youtube": "https://youtube.com/shorts/rw_7JrIeges",
       "yt_id": "rw_7JrIeges",
       "yt_uploaded": "2026-12-11T19:00:42.832278+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg0blHUzx7S/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4049984053422484447",
       "facebook": "https://www.facebook.com/reel/1783490716081919/",
       "errors": []
+    },
+    {
+      "slot": "show tota-o-6E4KxLXRI-5",
+      "kind": "show_short",
+      "source_id": "show:tota-o-6E4KxLXRI-5",
+      "source_title": "EUROCUP ZONE",
+      "title": "17 νίκες σε 20 ματς για τον ΠΑΟΚ | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/5QVXoqi7-BA",
+      "yt_id": "5QVXoqi7-BA",
+      "yt_uploaded": "2026-12-11T22:06:12.405122+00:00",
+      "yt_state": "pending"
     }
   ]
 }
