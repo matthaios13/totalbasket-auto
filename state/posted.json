@@ -76,7 +76,8 @@
     "S6EYgVxiwkI",
     "FssYSBUzBoc",
     "ptE6gimz2No",
-    "1QMUNvQfzQg"
+    "1QMUNvQfzQg",
+    "ataYpzRVmU0"
   ],
   "log": [
     {
@@ -1645,10 +1646,25 @@
       "youtube": "https://youtube.com/shorts/2iasYO4JXRI",
       "yt_id": "2iasYO4JXRI",
       "yt_uploaded": "2026-12-12T14:00:22.768144+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg2eAVViRts/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4050557397671541636",
       "facebook": "https://www.facebook.com/reel/1625075669423698/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 21:00",
+      "source_id": "ataYpzRVmU0",
+      "source_title": "ΑΕΚ-Ολυμπιακός 60-59  1974-75",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΟ 1974! 📼 ΑΕΚ – ΟΛΥΜΠΙΑΚΟΣ 60-59 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/8F-PRAD-dHg",
+      "yt_id": "8F-PRAD-dHg",
+      "yt_uploaded": "2026-12-12T19:00:30.742923+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg3AWYyhVGZ/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4050708430887462790",
+      "facebook": "https://www.facebook.com/reel/2703625150065923/",
       "errors": []
     }
   ]
