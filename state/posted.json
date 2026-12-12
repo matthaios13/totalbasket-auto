@@ -75,7 +75,8 @@
     "NIWXVgNjqRM",
     "S6EYgVxiwkI",
     "FssYSBUzBoc",
-    "ptE6gimz2No"
+    "ptE6gimz2No",
+    "1QMUNvQfzQg"
   ],
   "log": [
     {
@@ -1629,10 +1630,25 @@
       "youtube": "https://youtube.com/shorts/Ko3wINpp7YA",
       "yt_id": "Ko3wINpp7YA",
       "yt_uploaded": "2026-12-12T09:30:25.461529+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg1_Jaiu-oC/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4050421758288061102",
       "facebook": "https://www.facebook.com/reel/30415520378036088/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 16:00",
+      "source_id": "1QMUNvQfzQg",
+      "source_title": "2013-14 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΡΗΣ Θ. 90-53 ΤΕΛΙΚΟΣ ΚΥΠΕΛΛΟΥ",
+      "title": "ΤΟΤΕ ΠΟΥ ΚΡΙΘΗΚΕ ΤΟ ΤΡΟΠΑΙΟ! 🏆 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΡΗΣ 90-53 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/2iasYO4JXRI",
+      "yt_id": "2iasYO4JXRI",
+      "yt_uploaded": "2026-12-12T14:00:22.768144+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg2eAVViRts/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4050557397671541636",
+      "facebook": "https://www.facebook.com/reel/1625075669423698/",
       "errors": []
     }
   ]
