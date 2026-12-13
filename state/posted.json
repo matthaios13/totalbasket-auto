@@ -1666,6 +1666,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4050708430887462790",
       "facebook": "https://www.facebook.com/reel/2703625150065923/",
       "errors": []
+    },
+    {
+      "slot": "show tota--tpl7FL4BPQ-1",
+      "kind": "show_short",
+      "source_id": "show:tota--tpl7FL4BPQ-1",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Πώς ο Παναθηναϊκός κέρδισε το ντέρμπι | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/ZyHCnZLrD_E",
+      "yt_id": "ZyHCnZLrD_E",
+      "yt_uploaded": "2026-12-13T07:50:48.754536+00:00",
+      "yt_state": "pending"
     }
   ]
 }
