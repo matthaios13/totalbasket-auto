@@ -1677,7 +1677,7 @@
       "youtube": "https://youtube.com/shorts/ZyHCnZLrD_E",
       "yt_id": "ZyHCnZLrD_E",
       "yt_uploaded": "2026-12-13T07:50:48.754536+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota--tpl7FL4BPQ-2",
@@ -1689,6 +1689,18 @@
       "youtube": "https://youtube.com/shorts/fBSQORw2ffA",
       "yt_id": "fBSQORw2ffA",
       "yt_uploaded": "2026-12-13T08:00:52.974726+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show burak-cotd-20261213",
+      "kind": "show_short",
+      "source_id": "show:burak-cotd-20261213",
+      "source_title": "COMMENT OF THE DAY",
+      "title": "Φενέρμπαχτσε - Εφές 86-79: Το Comment of the Day του Burak Alaca 🏀 #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/V4hqkmK6T1o",
+      "yt_id": "V4hqkmK6T1o",
+      "yt_uploaded": "2026-12-13T08:48:25.817202+00:00",
       "yt_state": "pending"
     }
   ]
