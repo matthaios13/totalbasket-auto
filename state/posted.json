@@ -79,7 +79,8 @@
     "1QMUNvQfzQg",
     "ataYpzRVmU0",
     "tEWmhH8GjnA",
-    "6rS3VEOGuho"
+    "6rS3VEOGuho",
+    "QdB6__1Ya3o"
   ],
   "log": [
     {
@@ -1730,10 +1731,25 @@
       "youtube": "https://youtube.com/shorts/4eUoo4vg7zg",
       "yt_id": "4eUoo4vg7zg",
       "yt_uploaded": "2026-12-13T14:00:29.606573+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg5C0EUg2Uu/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4051282971922754276",
       "facebook": "https://www.facebook.com/reel/2705655769876723/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-13 21:00",
+      "source_id": "QdB6__1Ya3o",
+      "source_title": "Αρκαδικός - Άρης  50-90  2η  17/10/15  Nova",
+      "title": "ΑΠΟ ΤΟ ΑΡΧΕΙΟ ΤΟΥ ΕΛΛΗΝΙΚΟΥ ΜΠΑΣΚΕΤ! 🏀 ΑΡΚΑΔΙΚΟΣ – ΑΡΗΣ 50-90 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/opCK8Fdfoeg",
+      "yt_id": "opCK8Fdfoeg",
+      "yt_uploaded": "2026-12-13T19:07:33.440619+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg5mDOZPPyM/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4051437195502783529",
+      "facebook": "https://www.facebook.com/reel/1756884982774411/",
       "errors": []
     }
   ]
