@@ -77,7 +77,8 @@
     "FssYSBUzBoc",
     "ptE6gimz2No",
     "1QMUNvQfzQg",
-    "ataYpzRVmU0"
+    "ataYpzRVmU0",
+    "tEWmhH8GjnA"
   ],
   "log": [
     {
@@ -1701,7 +1702,23 @@
       "youtube": "https://youtube.com/shorts/V4hqkmK6T1o",
       "yt_id": "V4hqkmK6T1o",
       "yt_uploaded": "2026-12-13T08:48:25.817202+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-13 11:30",
+      "source_id": "tEWmhH8GjnA",
+      "source_title": "1997-98 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 55-48",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 55-48 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/lGu9mCImDZI",
+      "yt_id": "lGu9mCImDZI",
+      "yt_uploaded": "2026-12-13T09:30:19.914642+00:00",
+      "yt_state": "pending",
+      "facebook": "https://www.facebook.com/reel/2339905600140766/",
+      "errors": [
+        "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AHUPugSTthGHYFcYxmilNZG\"}}",
+        "Instagram Story: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"ALmqyOAPuYkYSN8GO2U1ON6\"}}"
+      ]
     }
   ]
 }
