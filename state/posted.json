@@ -78,7 +78,8 @@
     "ptE6gimz2No",
     "1QMUNvQfzQg",
     "ataYpzRVmU0",
-    "tEWmhH8GjnA"
+    "tEWmhH8GjnA",
+    "6rS3VEOGuho"
   ],
   "log": [
     {
@@ -1713,12 +1714,27 @@
       "youtube": "https://youtube.com/shorts/lGu9mCImDZI",
       "yt_id": "lGu9mCImDZI",
       "yt_uploaded": "2026-12-13T09:30:19.914642+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "facebook": "https://www.facebook.com/reel/2339905600140766/",
       "errors": [
         "Instagram: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"AHUPugSTthGHYFcYxmilNZG\"}}",
         "Instagram Story: publish 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"You reached the maximum number of posts that is allowed to be published by Content Publishing API.\",\"error_user_title\":\"Media publish limit exceeded\",\"fbtrace_id\":\"ALmqyOAPuYkYSN8GO2U1ON6\"}}"
       ]
+    },
+    {
+      "slot": "2026-12-13 16:00",
+      "source_id": "6rS3VEOGuho",
+      "source_title": "Αρης-Λε Μαν  93-74   Euroleague  20/12/07",
+      "title": "ΕΛΛΗΝΙΚΟ ΜΠΑΣΚΕΤ ΣΤΗΝ ΕΥΡΩΠΗ! 🏀 ΑΡΗΣ – ΛΕ ΜΑΝ 93-74 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/4eUoo4vg7zg",
+      "yt_id": "4eUoo4vg7zg",
+      "yt_uploaded": "2026-12-13T14:00:29.606573+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg5C0EUg2Uu/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4051282971922754276",
+      "facebook": "https://www.facebook.com/reel/2705655769876723/",
+      "errors": []
     }
   ]
 }
