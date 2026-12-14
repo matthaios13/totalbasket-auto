@@ -82,7 +82,8 @@
     "6rS3VEOGuho",
     "QdB6__1Ya3o",
     "TU0bVA8bQoc",
-    "Co01RUb5R-I"
+    "Co01RUb5R-I",
+    "xDW29gSa54c"
   ],
   "log": [
     {
@@ -1802,10 +1803,25 @@
       "youtube": "https://youtube.com/shorts/WYxsPkPn2L8",
       "yt_id": "WYxsPkPn2L8",
       "yt_uploaded": "2026-12-14T14:00:31.564786+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7nnMwF9jg/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4052006994507570033",
       "facebook": "https://www.facebook.com/reel/1535650161754760/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 21:00",
+      "source_id": "xDW29gSa54c",
+      "source_title": "2004-05 ΠΑΟΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 58-63",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΟΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 58-63 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/YIfJWTbyduc",
+      "yt_id": "YIfJWTbyduc",
+      "yt_uploaded": "2026-12-14T19:00:22.341219+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg8J7DWBFfT/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4052158379424383055",
+      "facebook": "https://www.facebook.com/reel/1163456926650070/",
       "errors": []
     }
   ]
