@@ -81,7 +81,8 @@
     "tEWmhH8GjnA",
     "6rS3VEOGuho",
     "QdB6__1Ya3o",
-    "TU0bVA8bQoc"
+    "TU0bVA8bQoc",
+    "Co01RUb5R-I"
   ],
   "log": [
     {
@@ -1775,7 +1776,7 @@
       "youtube": "https://youtube.com/shorts/NOQvWHDlPBk",
       "yt_id": "NOQvWHDlPBk",
       "yt_uploaded": "2026-12-14T09:11:53.649262+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-14 11:30",
@@ -1786,10 +1787,25 @@
       "youtube": "https://youtube.com/shorts/qA2GxilU_g0",
       "yt_id": "qA2GxilU_g0",
       "yt_uploaded": "2026-12-14T09:30:27.649560+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7IsxQuewX/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4051870983257788173",
       "facebook": "https://www.facebook.com/reel/1843913893818324/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 16:00",
+      "source_id": "Co01RUb5R-I",
+      "source_title": "Δυναμο Μοσχας - Αρης  71-69  Euroleague  8/3/07",
+      "title": "ΜΕΓΑΛΗ ΒΡΑΔΙΑ ΣΤΗΝ ΕΥΡΩΠΗ! 🔥 ΔΥΝΑΜΟ ΜΟΣΧΑΣ – ΑΡΗΣ 71-69 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/WYxsPkPn2L8",
+      "yt_id": "WYxsPkPn2L8",
+      "yt_uploaded": "2026-12-14T14:00:31.564786+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg7nnMwF9jg/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4052006994507570033",
+      "facebook": "https://www.facebook.com/reel/1535650161754760/",
       "errors": []
     }
   ]
