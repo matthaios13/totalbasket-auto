@@ -1751,6 +1751,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4051437195502783529",
       "facebook": "https://www.facebook.com/reel/1756884982774411/",
       "errors": []
+    },
+    {
+      "slot": "show tota--tpl7FL4BPQ-3",
+      "kind": "show_short",
+      "source_id": "show:tota--tpl7FL4BPQ-3",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Παναθηναϊκός κυρίαρχος στα ριμπάουντ | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/clee3Nv-XUc",
+      "yt_id": "clee3Nv-XUc",
+      "yt_uploaded": "2026-12-14T09:01:56.689269+00:00",
+      "yt_state": "pending"
     }
   ]
 }
