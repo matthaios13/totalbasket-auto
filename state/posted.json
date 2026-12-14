@@ -80,7 +80,8 @@
     "ataYpzRVmU0",
     "tEWmhH8GjnA",
     "6rS3VEOGuho",
-    "QdB6__1Ya3o"
+    "QdB6__1Ya3o",
+    "TU0bVA8bQoc"
   ],
   "log": [
     {
@@ -1762,7 +1763,7 @@
       "youtube": "https://youtube.com/shorts/clee3Nv-XUc",
       "yt_id": "clee3Nv-XUc",
       "yt_uploaded": "2026-12-14T09:01:56.689269+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota--tpl7FL4BPQ-4",
@@ -1775,6 +1776,21 @@
       "yt_id": "NOQvWHDlPBk",
       "yt_uploaded": "2026-12-14T09:11:53.649262+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-14 11:30",
+      "source_id": "TU0bVA8bQoc",
+      "source_title": "1968-69 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΑΕΚ 78-68",
+      "title": "ΚΛΑΣΙΚΟ ΝΤΕΡΜΠΙ! 🏀 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΑΕΚ 78-68 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/qA2GxilU_g0",
+      "yt_id": "qA2GxilU_g0",
+      "yt_uploaded": "2026-12-14T09:30:27.649560+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg7IsxQuewX/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4051870983257788173",
+      "facebook": "https://www.facebook.com/reel/1843913893818324/",
+      "errors": []
     }
   ]
 }
