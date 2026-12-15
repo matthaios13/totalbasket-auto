@@ -1823,6 +1823,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4052158379424383055",
       "facebook": "https://www.facebook.com/reel/1163456926650070/",
       "errors": []
+    },
+    {
+      "slot": "show tota--tpl7FL4BPQ-5",
+      "kind": "show_short",
+      "source_id": "show:tota--tpl7FL4BPQ-5",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Η μάχη των κατοχών υπέρ του Παναθηναϊκού | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/wOY7a4aXnKY",
+      "yt_id": "wOY7a4aXnKY",
+      "yt_uploaded": "2026-12-15T09:09:32.161942+00:00",
+      "yt_state": "pending"
     }
   ]
 }
