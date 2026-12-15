@@ -84,7 +84,8 @@
     "TU0bVA8bQoc",
     "Co01RUb5R-I",
     "xDW29gSa54c",
-    "ZehjibtuoYI"
+    "ZehjibtuoYI",
+    "popXTwtk2JE"
   ],
   "log": [
     {
@@ -1847,7 +1848,7 @@
       "youtube": "https://youtube.com/shorts/A3nj9K0_lpc",
       "yt_id": "A3nj9K0_lpc",
       "yt_uploaded": "2026-12-15T09:19:32.251475+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-15 11:30",
@@ -1858,10 +1859,25 @@
       "youtube": "https://youtube.com/shorts/jlhNvT54_eU",
       "yt_id": "jlhNvT54_eU",
       "yt_uploaded": "2026-12-15T09:30:27.055866+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg9tfjHuUZA/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4052595762310369282",
       "facebook": "https://www.facebook.com/reel/1216266377725769/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 16:00",
+      "source_id": "popXTwtk2JE",
+      "source_title": "ΟΛΥΜΠΙΑΚΟΣ-AEK  94-79  1976-77",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΟΛΥΜΠΙΑΚΟΣ – ΑΕΚ 94-79 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/yx4OTzzQJ5s",
+      "yt_id": "yx4OTzzQJ5s",
+      "yt_uploaded": "2026-12-15T14:00:26.634628+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg-McnBQzjz/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4052731898126405151",
+      "facebook": "https://www.facebook.com/reel/3736250436551004/",
       "errors": []
     }
   ]
