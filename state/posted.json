@@ -85,7 +85,8 @@
     "Co01RUb5R-I",
     "xDW29gSa54c",
     "ZehjibtuoYI",
-    "popXTwtk2JE"
+    "popXTwtk2JE",
+    "bby3vHLEUN0"
   ],
   "log": [
     {
@@ -1874,10 +1875,25 @@
       "youtube": "https://youtube.com/shorts/yx4OTzzQJ5s",
       "yt_id": "yx4OTzzQJ5s",
       "yt_uploaded": "2026-12-15T14:00:26.634628+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg-McnBQzjz/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4052731898126405151",
       "facebook": "https://www.facebook.com/reel/3736250436551004/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 21:00",
+      "source_id": "bby3vHLEUN0",
+      "source_title": "1962-63 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΣΙΜΕΝΤΑΛ ΜΙΛΑΝΟ 79-69",
+      "title": "ΠΑΝΑΘΗΝΑΪΚΟΣ – ΣΙΜΕΝΤΑΛ ΜΙΛΑΝΟ 79-69 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/LQ0ea1eIDbA",
+      "yt_id": "LQ0ea1eIDbA",
+      "yt_uploaded": "2026-12-15T19:00:27.217932+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg-uuj7Kbec/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4052882631493451023",
+      "facebook": "https://www.facebook.com/reel/1516929317017721/",
       "errors": []
     }
   ]
