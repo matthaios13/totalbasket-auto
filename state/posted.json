@@ -1895,6 +1895,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4052882631493451023",
       "facebook": "https://www.facebook.com/reel/1516929317017721/",
       "errors": []
+    },
+    {
+      "slot": "show tota-o-6E4KxLXRI-7",
+      "kind": "show_short",
+      "source_id": "show:tota-o-6E4KxLXRI-7",
+      "source_title": "EUROCUP ZONE",
+      "title": "Τι γίνεται αν επιστρέψει ο Όσμαν στον ΠΑΟΚ | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/deCLmS9zk-o",
+      "yt_id": "deCLmS9zk-o",
+      "yt_uploaded": "2026-12-16T07:47:52.078143+00:00",
+      "yt_state": "pending"
     }
   ]
 }
