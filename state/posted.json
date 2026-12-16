@@ -86,7 +86,8 @@
     "xDW29gSa54c",
     "ZehjibtuoYI",
     "popXTwtk2JE",
-    "bby3vHLEUN0"
+    "bby3vHLEUN0",
+    "uEZpi37acw8"
   ],
   "log": [
     {
@@ -1906,7 +1907,7 @@
       "youtube": "https://youtube.com/shorts/deCLmS9zk-o",
       "yt_id": "deCLmS9zk-o",
       "yt_uploaded": "2026-12-16T07:47:52.078143+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-o-6E4KxLXRI-8",
@@ -1918,7 +1919,22 @@
       "youtube": "https://youtube.com/shorts/UyZUcrc03Zk",
       "yt_id": "UyZUcrc03Zk",
       "yt_uploaded": "2026-12-16T07:57:56.494712+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-16 11:30",
+      "source_id": "uEZpi37acw8",
+      "source_title": "1991-92 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΒΙΡΤΟΥΣ ΡΟΜΑ 96-99",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΟ ΤΟ ΜΑΤΣ; 📼 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΒΙΡΤΟΥΣ ΡΟΜΑ 96-99 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/rAjA2XciDsY",
+      "yt_id": "rAjA2XciDsY",
+      "yt_uploaded": "2026-12-16T09:30:25.189945+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhASWlmhv1t/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4053321090689222347",
+      "facebook": "https://www.facebook.com/reel/1419154303399502/",
+      "errors": []
     }
   ]
 }
