@@ -1967,6 +1967,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4053607835781951207",
       "facebook": "https://www.facebook.com/reel/1657242636421348/",
       "errors": []
+    },
+    {
+      "slot": "show tota-o-6E4KxLXRI-9",
+      "kind": "show_short",
+      "source_id": "show:tota-o-6E4KxLXRI-9",
+      "source_title": "EUROCUP ZONE",
+      "title": "Γιατί δεν βγαίνουν παίκτες στην ΕΟΚ | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/k8ZWrruPoy0",
+      "yt_id": "k8ZWrruPoy0",
+      "yt_uploaded": "2026-12-17T07:47:04.158135+00:00",
+      "yt_state": "pending"
     }
   ]
 }
