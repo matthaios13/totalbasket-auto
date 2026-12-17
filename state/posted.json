@@ -89,7 +89,8 @@
     "bby3vHLEUN0",
     "uEZpi37acw8",
     "b5NqXHI3du8",
-    "nQKpUwSgsHs"
+    "nQKpUwSgsHs",
+    "0Pmrj3qDe9A"
   ],
   "log": [
     {
@@ -1978,7 +1979,7 @@
       "youtube": "https://youtube.com/shorts/k8ZWrruPoy0",
       "yt_id": "k8ZWrruPoy0",
       "yt_uploaded": "2026-12-17T07:47:04.158135+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-o-6E4KxLXRI-10",
@@ -1990,7 +1991,22 @@
       "youtube": "https://youtube.com/shorts/CsPGulP528c",
       "yt_id": "CsPGulP528c",
       "yt_uploaded": "2026-12-17T07:57:29.633675+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-17 11:30",
+      "source_id": "0Pmrj3qDe9A",
+      "source_title": "ΠΑΝΑΘΗΝΑΪΚΟΣ-ΟΛΥΜΠΙΑΚΟΣ 87-76 [1985-86 (ΕΡΤ,21/9/85)]",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΟ 1985! 📼 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 87-76 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/kW0wvP_cocg",
+      "yt_id": "kW0wvP_cocg",
+      "yt_uploaded": "2026-12-17T09:30:31.890617+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhC3LgSCRK8/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4054045875830484105",
+      "facebook": "https://www.facebook.com/reel/1562458455915826/",
+      "errors": []
     }
   ]
 }
