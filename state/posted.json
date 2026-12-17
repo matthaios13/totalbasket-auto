@@ -90,7 +90,8 @@
     "uEZpi37acw8",
     "b5NqXHI3du8",
     "nQKpUwSgsHs",
-    "0Pmrj3qDe9A"
+    "0Pmrj3qDe9A",
+    "DsTmD8f4wJI"
   ],
   "log": [
     {
@@ -2002,10 +2003,25 @@
       "youtube": "https://youtube.com/shorts/kW0wvP_cocg",
       "yt_id": "kW0wvP_cocg",
       "yt_uploaded": "2026-12-17T09:30:31.890617+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhC3LgSCRK8/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4054045875830484105",
       "facebook": "https://www.facebook.com/reel/1562458455915826/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-17 16:00",
+      "source_id": "DsTmD8f4wJI",
+      "source_title": "ΠΑΟΚ-ΑΕΚ 86-81 στη Λαρισα 1995-96 Α1 Hellenic Basketball",
+      "title": "ΚΛΑΣΙΚΟ ΝΤΕΡΜΠΙ! 🏀 ΠΑΟΚ – ΑΕΚ 86-81 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/71RuzznfqN8",
+      "yt_id": "71RuzznfqN8",
+      "yt_uploaded": "2026-12-17T14:00:29.856949+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhDV_ZzBn1g/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4054181506596852037",
+      "facebook": "https://www.facebook.com/reel/2381483422618254/",
       "errors": []
     }
   ]
