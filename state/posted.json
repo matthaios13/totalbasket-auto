@@ -93,7 +93,8 @@
     "0Pmrj3qDe9A",
     "DsTmD8f4wJI",
     "M2k1o3qqlUc",
-    "VKGzHlGGwJ0"
+    "VKGzHlGGwJ0",
+    "-wrY1UKZ2M8"
   ],
   "log": [
     {
@@ -2050,10 +2051,25 @@
       "youtube": "https://youtube.com/shorts/nlq_8mCQm58",
       "yt_id": "nlq_8mCQm58",
       "yt_uploaded": "2026-12-18T09:30:33.305915+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhFb_BEz6kz/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4054770957641772507",
       "facebook": "https://www.facebook.com/reel/2720740418364025/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-18 16:00",
+      "source_id": "-wrY1UKZ2M8",
+      "source_title": "1970-71 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΝΑΜΠΡΙΚ 89-52",
+      "title": "ΡΕΤΡΟ ΜΠΑΣΚΕΤ! 📼 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΣΝΑΜΠΡΙΚ 89-52 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/wkBugpzTmSA",
+      "yt_id": "wkBugpzTmSA",
+      "yt_uploaded": "2026-12-18T14:00:47.062577+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhF60l2SS7a/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4054906255507152456",
+      "facebook": "https://www.facebook.com/reel/1691593245958384/",
       "errors": []
     }
   ]
