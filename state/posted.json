@@ -2130,11 +2130,23 @@
       "youtube": "https://youtube.com/shorts/Hkq6jqq1IJw",
       "yt_id": "Hkq6jqq1IJw",
       "yt_uploaded": "2026-12-19T19:00:27.476218+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhJB6HgAMz7/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4055781776170872836",
       "facebook": "https://www.facebook.com/reel/1555606286554568/",
       "errors": []
+    },
+    {
+      "slot": "show tota-ZpgyYflFXkE-1",
+      "kind": "show_short",
+      "source_id": "show:tota-ZpgyYflFXkE-1",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Φουρνιέ δεν πέφτει καθόλου | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/AHwxj29yeP0",
+      "yt_id": "AHwxj29yeP0",
+      "yt_uploaded": "2026-12-19T21:16:19.227759+00:00",
+      "yt_state": "pending"
     }
   ]
 }
