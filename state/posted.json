@@ -98,7 +98,8 @@
     "mqlxVCCjj6Y",
     "IQdU0uz0x7c",
     "rM8X9QWfUnY",
-    "JOmdy4DI6RU"
+    "JOmdy4DI6RU",
+    "AbqDh7dTuMI"
   ],
   "log": [
     {
@@ -2170,7 +2171,22 @@
       "youtube": "https://youtube.com/shorts/1rAH_MTXmvY",
       "yt_id": "1rAH_MTXmvY",
       "yt_uploaded": "2026-12-20T08:22:43.837941+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-20 11:30",
+      "source_id": "AbqDh7dTuMI",
+      "source_title": "2010-11 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 108-61",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 108-61 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/9svgxnz__Ss",
+      "yt_id": "9svgxnz__Ss",
+      "yt_uploaded": "2026-12-20T09:30:38.655974+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhKlfdegg41/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4056219830950433404",
+      "facebook": "https://www.facebook.com/reel/2034636057725280/",
+      "errors": []
     }
   ]
 }
