@@ -2146,6 +2146,18 @@
       "youtube": "https://youtube.com/shorts/AHwxj29yeP0",
       "yt_id": "AHwxj29yeP0",
       "yt_uploaded": "2026-12-19T21:16:19.227759+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show tota-ZpgyYflFXkE-2",
+      "kind": "show_short",
+      "source_id": "show:tota-ZpgyYflFXkE-2",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Φάλ δεν είναι τόσο κακός όσο λένε | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/Ti10qTwSWj8",
+      "yt_id": "Ti10qTwSWj8",
+      "yt_uploaded": "2026-12-20T07:18:58.352547+00:00",
       "yt_state": "pending"
     }
   ]
