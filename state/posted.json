@@ -99,7 +99,8 @@
     "IQdU0uz0x7c",
     "rM8X9QWfUnY",
     "JOmdy4DI6RU",
-    "AbqDh7dTuMI"
+    "AbqDh7dTuMI",
+    "_Pr2iH1pA6E"
   ],
   "log": [
     {
@@ -2182,10 +2183,25 @@
       "youtube": "https://youtube.com/shorts/9svgxnz__Ss",
       "yt_id": "9svgxnz__Ss",
       "yt_uploaded": "2026-12-20T09:30:38.655974+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhKlfdegg41/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4056219830950433404",
       "facebook": "https://www.facebook.com/reel/2034636057725280/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-20 16:00",
+      "source_id": "_Pr2iH1pA6E",
+      "source_title": "Ηλυσιακος-Αρης  80-118   13/12/1986",
+      "title": "ΑΠΟ ΤΟ ΑΡΧΕΙΟ ΤΟΥ ΕΛΛΗΝΙΚΟΥ ΜΠΑΣΚΕΤ! 🏀 ΗΛΥΣΙΑΚΟΣ – ΑΡΗΣ 80-118 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/-oVFbLfQOaA",
+      "yt_id": "-oVFbLfQOaA",
+      "yt_uploaded": "2026-12-20T14:00:31.102505+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhLEYO1Cfo1/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4056355650465873049",
+      "facebook": "https://www.facebook.com/reel/4658766784381360/",
       "errors": []
     }
   ]
