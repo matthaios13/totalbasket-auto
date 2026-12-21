@@ -2270,11 +2270,23 @@
       "youtube": "https://youtube.com/shorts/xMcg4RaI_JQ",
       "yt_id": "xMcg4RaI_JQ",
       "yt_uploaded": "2026-12-21T14:00:32.714673+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhNpPtRhR7W/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4057080869963700577",
       "facebook": "https://www.facebook.com/reel/1844483569929946/",
       "errors": []
+    },
+    {
+      "slot": "show tg-lekos-c3-20261221",
+      "kind": "show_short",
+      "source_id": "show:tg-lekos-c3-20261221",
+      "source_title": "TOTAL_GUESTS",
+      "title": "«Με τη δουλειά όλα γίνονται» 💪 | Total Guests #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/71MP07YR3gk",
+      "yt_id": "71MP07YR3gk",
+      "yt_uploaded": "2026-12-21T15:19:27.544079+00:00",
+      "yt_state": "pending"
     }
   ]
 }
