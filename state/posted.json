@@ -2322,11 +2322,23 @@
       "youtube": "https://youtube.com/shorts/1YNqJ9wz31w",
       "yt_id": "1YNqJ9wz31w",
       "yt_uploaded": "2026-12-21T19:00:48.822468+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhOLiaywW8T/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4057231494085705584",
       "facebook": "https://www.facebook.com/reel/1467503648388898/",
       "errors": []
+    },
+    {
+      "slot": "show tota-9MfAXFSBlsU-2",
+      "kind": "show_short",
+      "source_id": "show:tota-9MfAXFSBlsU-2",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Ο Ολυμπιακός άξιζε την Ευρωλίγκα | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/4ioMjPKFoHs",
+      "yt_id": "4ioMjPKFoHs",
+      "yt_uploaded": "2026-12-21T22:02:03.541697+00:00",
+      "yt_state": "pending"
     }
   ]
 }
