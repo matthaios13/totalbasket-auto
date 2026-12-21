@@ -2219,6 +2219,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4056506683562114570",
       "facebook": "https://www.facebook.com/reel/1036092675580032/",
       "errors": []
+    },
+    {
+      "slot": "show tota-ZpgyYflFXkE-4",
+      "kind": "show_short",
+      "source_id": "show:tota-ZpgyYflFXkE-4",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Γιατί έχασε ο Παναθηναϊκός από τον Αστέρα | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/Ly4SWJAho9U",
+      "yt_id": "Ly4SWJAho9U",
+      "yt_uploaded": "2026-12-21T09:12:27.012457+00:00",
+      "yt_state": "pending"
     }
   ]
 }
