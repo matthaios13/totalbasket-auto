@@ -102,7 +102,8 @@
     "AbqDh7dTuMI",
     "_Pr2iH1pA6E",
     "33be2BC7xZc",
-    "dgz8RuQL6hA"
+    "dgz8RuQL6hA",
+    "eRcLZhJJUuY"
   ],
   "log": [
     {
@@ -2231,7 +2232,7 @@
       "youtube": "https://youtube.com/shorts/Ly4SWJAho9U",
       "yt_id": "Ly4SWJAho9U",
       "yt_uploaded": "2026-12-21T09:12:27.012457+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-ZpgyYflFXkE-5",
@@ -2243,7 +2244,7 @@
       "youtube": "https://youtube.com/shorts/25cbeUMqwpY",
       "yt_id": "25cbeUMqwpY",
       "yt_uploaded": "2026-12-21T09:22:31.266844+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-21 11:30",
@@ -2254,10 +2255,25 @@
       "youtube": "https://youtube.com/shorts/epENQIF1gBM",
       "yt_id": "epENQIF1gBM",
       "yt_uploaded": "2026-12-21T09:30:32.812322+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhNKRsVgaxt/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4056944798193554307",
       "facebook": "https://www.facebook.com/reel/1551431223717262/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-21 16:00",
+      "source_id": "eRcLZhJJUuY",
+      "source_title": "Άρης - Κόροιβος Αμαλιάδας 99-56  19η  17/2/16  Nova",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΟ ΤΟ ΜΑΤΣ; 📼 ΑΡΗΣ – ΚΟΡΟΙΒΟΣ ΑΜΑΛΙΑΔΑΣ 99-56 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/xMcg4RaI_JQ",
+      "yt_id": "xMcg4RaI_JQ",
+      "yt_uploaded": "2026-12-21T14:00:32.714673+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhNpPtRhR7W/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4057080869963700577",
+      "facebook": "https://www.facebook.com/reel/1844483569929946/",
       "errors": []
     }
   ]
