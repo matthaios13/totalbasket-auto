@@ -105,7 +105,8 @@
     "dgz8RuQL6hA",
     "eRcLZhJJUuY",
     "micmL4UZB5w",
-    "xgFC0GE4LNI"
+    "xgFC0GE4LNI",
+    "VtRSyZJpZ0I"
   ],
   "log": [
     {
@@ -2362,10 +2363,25 @@
       "youtube": "https://youtube.com/shorts/zgTitp6WvuY",
       "yt_id": "zgTitp6WvuY",
       "yt_uploaded": "2026-12-22T09:30:31.393029+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhPvEbRgZjR/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4057669292421675672",
       "facebook": "https://www.facebook.com/reel/1183762787958715/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-22 16:00",
+      "source_id": "VtRSyZJpZ0I",
+      "source_title": "1968-69 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 70-76",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1968! 📼 ΑΕΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 70-76 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/cANDOipficw",
+      "yt_id": "cANDOipficw",
+      "yt_uploaded": "2026-12-22T14:00:28.185947+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhQN9guos1_/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4057805092338969254",
+      "facebook": "https://www.facebook.com/reel/1578387327382058/",
       "errors": []
     }
   ]
