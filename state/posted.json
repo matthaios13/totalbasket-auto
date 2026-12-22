@@ -2338,7 +2338,7 @@
       "youtube": "https://youtube.com/shorts/4ioMjPKFoHs",
       "yt_id": "4ioMjPKFoHs",
       "yt_uploaded": "2026-12-21T22:02:03.541697+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-9MfAXFSBlsU-3",
@@ -2350,7 +2350,7 @@
       "youtube": "https://youtube.com/shorts/n51fnWte8Dc",
       "yt_id": "n51fnWte8Dc",
       "yt_uploaded": "2026-12-21T22:12:07.651279+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     }
   ]
 }
