@@ -108,7 +108,8 @@
     "xgFC0GE4LNI",
     "VtRSyZJpZ0I",
     "uOfcWf8hGkg",
-    "XO61_quk-KY"
+    "XO61_quk-KY",
+    "ZVr6KNAA4Lc"
   ],
   "log": [
     {
@@ -2434,10 +2435,25 @@
       "youtube": "https://youtube.com/shorts/NPRczbYn1VA",
       "yt_id": "NPRczbYn1VA",
       "yt_uploaded": "2026-12-23T09:30:36.652805+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhST8Ueo-Oe/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4058394369436535377",
       "facebook": "https://www.facebook.com/reel/1851256822687474/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 16:00",
+      "source_id": "ZVr6KNAA4Lc",
+      "source_title": "OΛΥΜΠΙΑΚΟΣ-AEK  89-72  1975-76",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1975! 📼 ΟΛΥΜΠΙΑΚΟΣ – ΑΕΚ 89-72 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/SUfkMgdORJ8",
+      "yt_id": "SUfkMgdORJ8",
+      "yt_uploaded": "2026-12-23T14:00:36.474371+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhSyxUmhdH7/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4058530136705015287",
+      "facebook": "https://www.facebook.com/reel/28722795734063366/",
       "errors": []
     }
   ]
