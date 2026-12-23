@@ -2399,6 +2399,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4057956969890238898",
       "facebook": "https://www.facebook.com/reel/1080491258426592/",
       "errors": []
+    },
+    {
+      "slot": "show tota-9MfAXFSBlsU-1",
+      "kind": "show_short",
+      "source_id": "show:tota-9MfAXFSBlsU-1",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Η μεγαλύτερη απογοήτευση της χρονιάς | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/rqO5IIrYNFI",
+      "yt_id": "rqO5IIrYNFI",
+      "yt_uploaded": "2026-12-23T07:41:14.289007+00:00",
+      "yt_state": "pending"
     }
   ]
 }
