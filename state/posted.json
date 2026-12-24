@@ -2471,6 +2471,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4058681459360447679",
       "facebook": "https://www.facebook.com/reel/1537642148226625/",
       "errors": []
+    },
+    {
+      "slot": "show tota-9MfAXFSBlsU-4",
+      "kind": "show_short",
+      "source_id": "show:tota-9MfAXFSBlsU-4",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Πρωτοχρονιά μέσα στο αεροπλάνο! | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/iE88k9oz18U",
+      "yt_id": "iE88k9oz18U",
+      "yt_uploaded": "2026-12-24T07:11:55.741085+00:00",
+      "yt_state": "pending"
     }
   ]
 }
