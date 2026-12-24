@@ -2482,6 +2482,18 @@
       "youtube": "https://youtube.com/shorts/iE88k9oz18U",
       "yt_id": "iE88k9oz18U",
       "yt_uploaded": "2026-12-24T07:11:55.741085+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show tota-JHvZRSrnmwY-1",
+      "kind": "show_short",
+      "source_id": "show:tota-JHvZRSrnmwY-1",
+      "source_title": "EUROCUP ZONE",
+      "title": "Δύσκολη νίκη του ΠΑΟΚ στην Ουλμ | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/qBRSaIezzuk",
+      "yt_id": "qBRSaIezzuk",
+      "yt_uploaded": "2026-12-24T09:06:06.546523+00:00",
       "yt_state": "pending"
     }
   ]
