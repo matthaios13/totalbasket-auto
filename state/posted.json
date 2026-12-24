@@ -111,7 +111,8 @@
     "XO61_quk-KY",
     "ZVr6KNAA4Lc",
     "DQR4el1To8w",
-    "MXXPMP6s97U"
+    "MXXPMP6s97U",
+    "9UyKah8RgI0"
   ],
   "log": [
     {
@@ -2506,10 +2507,25 @@
       "youtube": "https://youtube.com/shorts/uS5uNTimums",
       "yt_id": "uS5uNTimums",
       "yt_uploaded": "2026-12-24T09:30:39.784922+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhU4q7WBMW6/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4059118838151800119",
       "facebook": "https://www.facebook.com/reel/1653678736445655/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-24 16:00",
+      "source_id": "9UyKah8RgI0",
+      "source_title": "2013-14 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 59-56",
+      "title": "ΚΛΑΣΙΚΟ ΝΤΕΡΜΠΙ! 🏀 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 59-56 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/vNwoeZ5RKu8",
+      "yt_id": "vNwoeZ5RKu8",
+      "yt_uploaded": "2026-12-24T14:00:45.324449+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhVXlX8i_Rb/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4059255288497461017",
+      "facebook": "https://www.facebook.com/reel/1738772384343834/",
       "errors": []
     }
   ]
