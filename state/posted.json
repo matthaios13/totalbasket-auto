@@ -114,7 +114,8 @@
     "MXXPMP6s97U",
     "9UyKah8RgI0",
     "-aRMZMiceuE",
-    "ozt_PuvNGEw"
+    "ozt_PuvNGEw",
+    "rz5vP4dEf2Y"
   ],
   "log": [
     {
@@ -2566,10 +2567,25 @@
       "youtube": "https://youtube.com/shorts/UF-g65W7vbI",
       "yt_id": "UF-g65W7vbI",
       "yt_uploaded": "2026-12-25T09:30:28.417044+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhXdclEhGUw/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4059843717418031155",
       "facebook": "https://www.facebook.com/reel/1223946023908217/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 16:00",
+      "source_id": "rz5vP4dEf2Y",
+      "source_title": "1989-90 ΕΣΠΕΡΟΣ Κ.-ΠΑΝΑΘΗΝΑΙΚΟΣ 76-83",
+      "title": "ΡΕΤΡΟ ΜΠΑΣΚΕΤ! 📼 ΕΣΠΕΡΟΣ ΚΑΛΛΙΘΕΑΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 76-83 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Dqe-ZIZXv_c",
+      "yt_id": "Dqe-ZIZXv_c",
+      "yt_uploaded": "2026-12-25T14:00:36.139654+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhX8XfyiLba/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4059979749236411193",
+      "facebook": "https://www.facebook.com/reel/1839260507186050/",
       "errors": []
     }
   ]
