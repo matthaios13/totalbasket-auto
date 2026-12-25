@@ -113,7 +113,8 @@
     "DQR4el1To8w",
     "MXXPMP6s97U",
     "9UyKah8RgI0",
-    "-aRMZMiceuE"
+    "-aRMZMiceuE",
+    "ozt_PuvNGEw"
   ],
   "log": [
     {
@@ -2554,7 +2555,22 @@
       "youtube": "https://youtube.com/shorts/sC6uxbyskIU",
       "yt_id": "sC6uxbyskIU",
       "yt_uploaded": "2026-12-25T07:41:23.588372+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-25 11:30",
+      "source_id": "ozt_PuvNGEw",
+      "source_title": "2002-03 ΜΑΚΕΔΟΝΙΚΟΣ-ΠΑΝΑΘΗΝΑΙΚΟΣ 72-76",
+      "title": "ΜΑΚΕΔΟΝΙΚΟΣ – ΠΑΝΑΘΗΝΑΪΚΟΣ 72-76 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/UF-g65W7vbI",
+      "yt_id": "UF-g65W7vbI",
+      "yt_uploaded": "2026-12-25T09:30:28.417044+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhXdclEhGUw/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4059843717418031155",
+      "facebook": "https://www.facebook.com/reel/1223946023908217/",
+      "errors": []
     }
   ]
 }
