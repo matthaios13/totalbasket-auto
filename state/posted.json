@@ -2543,6 +2543,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4059406321990375480",
       "facebook": "https://www.facebook.com/reel/2349820079144673/",
       "errors": []
+    },
+    {
+      "slot": "show tota-JHvZRSrnmwY-1-v2",
+      "kind": "show_short",
+      "source_id": "show:tota-JHvZRSrnmwY-1-v2",
+      "source_title": "EUROCUP ZONE",
+      "title": "Δύσκολη νίκη του ΠΑΟΚ στην Ουλμ | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/sC6uxbyskIU",
+      "yt_id": "sC6uxbyskIU",
+      "yt_uploaded": "2026-12-25T07:41:23.588372+00:00",
+      "yt_state": "pending"
     }
   ]
 }
