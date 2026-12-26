@@ -2603,6 +2603,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4060130684037283052",
       "facebook": "https://www.facebook.com/reel/1205660795760243/",
       "errors": []
+    },
+    {
+      "slot": "show totb-manolopoulos-A",
+      "kind": "show_short",
+      "source_id": "show:totb-manolopoulos-A",
+      "source_title": "Total Guests",
+      "title": "«Η γενιά είναι πιο soft» λέει ο Μανωλόπουλος | Total Guests #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/mir7mQWYmag",
+      "yt_id": "mir7mQWYmag",
+      "yt_uploaded": "2026-12-26T07:31:54.400247+00:00",
+      "yt_state": "pending"
     }
   ]
 }
