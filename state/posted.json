@@ -117,7 +117,8 @@
     "ozt_PuvNGEw",
     "rz5vP4dEf2Y",
     "vDRV-X02V0Q",
-    "oZqdlW_qSeM"
+    "oZqdlW_qSeM",
+    "9_hxVob13YY"
   ],
   "log": [
     {
@@ -2638,10 +2639,25 @@
       "youtube": "https://youtube.com/shorts/BiKHwJaDRf8",
       "yt_id": "BiKHwJaDRf8",
       "yt_uploaded": "2026-12-26T09:30:27.049257+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhaCVjXhKUL/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4060568796233566563",
       "facebook": "https://www.facebook.com/reel/1820521239017438/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-26 16:00",
+      "source_id": "9_hxVob13YY",
+      "source_title": "1993-94 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 78-59",
+      "title": "ΚΛΑΣΙΚΟ ΝΤΕΡΜΠΙ! 🏀 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 78-59 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/dDNNp0T5VJI",
+      "yt_id": "dDNNp0T5VJI",
+      "yt_uploaded": "2026-12-26T14:00:28.258458+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhahI-eNKtL/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4060704317458728853",
+      "facebook": "https://www.facebook.com/reel/2444750959629252/",
       "errors": []
     }
   ]
