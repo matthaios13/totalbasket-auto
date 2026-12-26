@@ -2614,6 +2614,18 @@
       "youtube": "https://youtube.com/shorts/mir7mQWYmag",
       "yt_id": "mir7mQWYmag",
       "yt_uploaded": "2026-12-26T07:31:54.400247+00:00",
+      "yt_state": "public"
+    },
+    {
+      "slot": "show tota-JHvZRSrnmwY-3",
+      "kind": "show_short",
+      "source_id": "show:tota-JHvZRSrnmwY-3",
+      "source_title": "EUROCUP ZONE",
+      "title": "Το κακό ξεκίνημα του ΠΑΟΚ στην Ουλμ | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/6tgzwfh7Q94",
+      "yt_id": "6tgzwfh7Q94",
+      "yt_uploaded": "2026-12-26T09:05:26.363291+00:00",
       "yt_state": "pending"
     }
   ]
