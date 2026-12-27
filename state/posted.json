@@ -2675,6 +2675,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4060855382987512421",
       "facebook": "https://www.facebook.com/reel/1535476385143726/",
       "errors": []
+    },
+    {
+      "slot": "show totb-manolopoulos-B",
+      "kind": "show_short",
+      "source_id": "show:totb-manolopoulos-B",
+      "source_title": "Total Guests",
+      "title": "Μανωλόπουλος για Ζέλικο: «Κορυφαίος όλων των εποχών» | Total Guests #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/QhPs-j-uInw",
+      "yt_id": "QhPs-j-uInw",
+      "yt_uploaded": "2026-12-27T07:06:49.724249+00:00",
+      "yt_state": "pending"
     }
   ]
 }
