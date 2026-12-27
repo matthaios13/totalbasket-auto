@@ -120,7 +120,8 @@
     "oZqdlW_qSeM",
     "9_hxVob13YY",
     "EFuu1f2-1L4",
-    "n3NStRFZ6qI"
+    "n3NStRFZ6qI",
+    "j4_9D2-IbPQ"
   ],
   "log": [
     {
@@ -2710,10 +2711,25 @@
       "youtube": "https://youtube.com/shorts/MaqohgZsCU4",
       "yt_id": "MaqohgZsCU4",
       "yt_uploaded": "2026-12-27T09:30:32.286677+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhcnC6cqxD5/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4061293027529451465",
       "facebook": "https://www.facebook.com/reel/1868784944157597/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-27 16:00",
+      "source_id": "j4_9D2-IbPQ",
+      "source_title": "ΑΕΚ-ΠΕΡΙΣΤΕΡΙ  64-60  2011  σφυρα καλα",
+      "title": "ΑΠΟ ΤΟ ΑΡΧΕΙΟ ΤΟΥ ΕΛΛΗΝΙΚΟΥ ΜΠΑΣΚΕΤ! 🏀 ΑΕΚ – ΠΕΡΙΣΤΕΡΙ 64-60 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/45kV7NPPlyY",
+      "yt_id": "45kV7NPPlyY",
+      "yt_uploaded": "2026-12-27T14:00:23.595543+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhdF8ZtJ3e7/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4061429494169661643",
+      "facebook": "https://www.facebook.com/reel/1193260323436691/",
       "errors": []
     }
   ]
