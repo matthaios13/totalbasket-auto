@@ -119,7 +119,8 @@
     "vDRV-X02V0Q",
     "oZqdlW_qSeM",
     "9_hxVob13YY",
-    "EFuu1f2-1L4"
+    "EFuu1f2-1L4",
+    "n3NStRFZ6qI"
   ],
   "log": [
     {
@@ -2686,7 +2687,7 @@
       "youtube": "https://youtube.com/shorts/QhPs-j-uInw",
       "yt_id": "QhPs-j-uInw",
       "yt_uploaded": "2026-12-27T07:06:49.724249+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-JHvZRSrnmwY-4",
@@ -2698,7 +2699,22 @@
       "youtube": "https://youtube.com/shorts/tw-sLkIT--8",
       "yt_id": "tw-sLkIT--8",
       "yt_uploaded": "2026-12-27T07:17:24.551220+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-27 11:30",
+      "source_id": "n3NStRFZ6qI",
+      "source_title": "1976-77 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 86-93",
+      "title": "ΣΠΑΝΙΟ ΒΙΝΤΕΟ ΑΠΟ ΤΟ 1976! 📼 ΑΕΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 86-93 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/MaqohgZsCU4",
+      "yt_id": "MaqohgZsCU4",
+      "yt_uploaded": "2026-12-27T09:30:32.286677+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhcnC6cqxD5/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4061293027529451465",
+      "facebook": "https://www.facebook.com/reel/1868784944157597/",
+      "errors": []
     }
   ]
 }
