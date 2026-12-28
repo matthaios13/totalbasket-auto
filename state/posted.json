@@ -123,7 +123,8 @@
     "n3NStRFZ6qI",
     "j4_9D2-IbPQ",
     "wm9U_fp0pSY",
-    "LBvsmQNJEns"
+    "LBvsmQNJEns",
+    "--f6Re11ESw"
   ],
   "log": [
     {
@@ -2772,7 +2773,7 @@
       "youtube": "https://youtube.com/shorts/pqM_vf5mB5g",
       "yt_id": "pqM_vf5mB5g",
       "yt_uploaded": "2026-12-28T09:14:01.853555+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-28 11:30",
@@ -2783,10 +2784,25 @@
       "youtube": "https://youtube.com/shorts/RznDBC2mBDM",
       "yt_id": "RznDBC2mBDM",
       "yt_uploaded": "2026-12-28T09:38:02.133817+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhfMsqDvPI3/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4062022212431737766",
       "facebook": "https://www.facebook.com/reel/1852356026890420/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-28 16:00",
+      "source_id": "--f6Re11ESw",
+      "source_title": "Άρης - Λαύριο  82-68 17η 6/2/16  Nova",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΟ ΤΟ ΜΑΤΣ; 📼 ΑΡΗΣ – ΛΑΥΡΙΟ 82-68 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/rC06WZfdAjk",
+      "yt_id": "rC06WZfdAjk",
+      "yt_uploaded": "2026-12-28T14:00:37.147385+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhfq2t9oH0d/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4062154505205385614",
+      "facebook": "https://www.facebook.com/reel/1516270423941391/",
       "errors": []
     }
   ]
