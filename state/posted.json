@@ -2748,6 +2748,18 @@
       "errors": [
         "Instagram Story: Instagram processing error: {'id': '18131024975515261', 'status': 'Error: Media upload has failed with error code 2207077', 'status_code': 'ERROR'}"
       ]
+    },
+    {
+      "slot": "show tota-JHvZRSrnmwY-5",
+      "kind": "show_short",
+      "source_id": "show:tota-JHvZRSrnmwY-5",
+      "source_title": "EUROCUP ZONE",
+      "title": "Πώς σχεδίασε ο Άρης την τελευταία φάση | EUROCUP ZONE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/TL-sA83TZpQ",
+      "yt_id": "TL-sA83TZpQ",
+      "yt_uploaded": "2026-12-28T09:04:02.512876+00:00",
+      "yt_state": "pending"
     }
   ]
 }
