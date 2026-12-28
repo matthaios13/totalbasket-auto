@@ -122,7 +122,8 @@
     "EFuu1f2-1L4",
     "n3NStRFZ6qI",
     "j4_9D2-IbPQ",
-    "wm9U_fp0pSY"
+    "wm9U_fp0pSY",
+    "LBvsmQNJEns"
   ],
   "log": [
     {
@@ -2759,7 +2760,7 @@
       "youtube": "https://youtube.com/shorts/TL-sA83TZpQ",
       "yt_id": "TL-sA83TZpQ",
       "yt_uploaded": "2026-12-28T09:04:02.512876+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-9MfAXFSBlsU-2-v2",
@@ -2772,6 +2773,21 @@
       "yt_id": "pqM_vf5mB5g",
       "yt_uploaded": "2026-12-28T09:14:01.853555+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-28 11:30",
+      "source_id": "LBvsmQNJEns",
+      "source_title": "1995-96 ΠΑΟΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 68-69",
+      "title": "ΤΟ ΝΤΕΡΜΠΙ ΠΟΥ ΔΕΝ ΞΕΧΝΙΕΤΑΙ! 🔥 ΠΑΟΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 68-69 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/RznDBC2mBDM",
+      "yt_id": "RznDBC2mBDM",
+      "yt_uploaded": "2026-12-28T09:38:02.133817+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhfMsqDvPI3/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4062022212431737766",
+      "facebook": "https://www.facebook.com/reel/1852356026890420/",
+      "errors": []
     }
   ]
 }
