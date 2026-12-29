@@ -126,7 +126,8 @@
     "LBvsmQNJEns",
     "--f6Re11ESw",
     "4HGlJQvgFH8",
-    "Rzzbohy5MeQ"
+    "Rzzbohy5MeQ",
+    "cOUtUhIIjK0"
   ],
   "log": [
     {
@@ -2855,10 +2856,26 @@
       "youtube": "https://youtube.com/shorts/cXjIuRCvp7c",
       "yt_id": "cXjIuRCvp7c",
       "yt_uploaded": "2026-12-29T09:37:25.565464+00:00",
-      "yt_state": "pending",
+      "yt_state": "held",
       "instagram": "https://www.instagram.com/reel/Dhhxh24hZ-9/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4062746648115134828",
       "facebook": "https://www.facebook.com/reel/1903845317307310/",
+      "errors": [],
+      "yt_reason": "μπλοκάρισμα σε χώρες: {'blocked': ['AD', 'AE', 'AF', 'AG', 'AI', 'AL', 'AM', 'AO', 'AQ', 'AR', 'AS', 'AT', 'AU', 'AW', 'AX', 'AZ', 'BA', 'BB', 'BD', 'BE', 'BF', 'BG', 'BH', 'BI', 'BJ', 'BL', 'BM', 'BN', 'BO', 'BQ', 'BR', 'BS', 'BT', 'BV', 'BW', 'BY', 'BZ', 'CA', 'CC', 'CD', 'CF', 'CG', 'CH', 'CI', 'CK', 'CL', 'CM', 'CN', 'CO', 'CR', 'CU', 'CV', 'CW', 'CX', 'CY', 'CZ', 'DE', 'DJ', 'DK', 'DM', 'DO', 'DZ', 'EC', 'EE', 'EG', 'EH', 'ER', 'ES', 'ET', 'FI', 'FJ', 'FK', 'FM', 'FO', 'FR', 'GA', 'GB', 'GD', 'GE', 'GF', 'GG', 'GH', 'GI', 'GL', 'GM', 'GN', 'GP', 'GQ', 'GR', 'GS', 'GT', 'GU', 'GW', 'GY', 'HK', 'HM', 'HN', 'HR', 'HT', 'HU', 'ID', 'IE', 'IL', 'IM', 'IN', 'IO', 'IQ', 'IR', 'IS', 'IT', 'JE', 'JM', 'JO', 'JP', 'KE', 'KG', 'KH', 'KI', 'KM', 'KN', 'KP', 'KR', 'KW', 'KY', 'KZ', 'LA', 'LB', 'LC', 'LI', 'LK', 'LR', 'LS', 'LT', 'LU', 'LV', 'LY', 'MA', 'MC', 'MD', 'ME', 'MF', 'MG', 'MH', 'MK', 'ML', 'MM', 'MN', 'MO', 'MP', 'MQ', 'MR', 'MS', 'MT', 'MU', 'MV', 'MW', 'MX', 'MY', 'MZ', 'NA', 'NC', 'NE', 'NF', 'NG', 'NI', 'NL', 'NO', 'NP', 'NR', 'NU', 'NZ', 'OM', 'PA', 'PE', 'PF', 'PG', 'PH', 'PK', 'PL', 'PM', 'PN', 'PR', 'PS', 'PT', 'PW', 'PY', 'QA', 'RE', 'RO', 'RS', 'RU', 'RW', 'SA', 'SB', 'SC', 'SD', 'SE', 'SG', 'SH', 'SI', 'SJ', 'SK', 'SL', 'SM', 'SN', 'SO', 'SR', 'SS', 'ST', 'SV', 'SX', 'SY', 'SZ', 'TC', 'TD', 'TF', 'TG', 'TH', 'TJ', 'TK', 'TL', 'TM', 'TN', 'TO', 'TR', 'TT', 'TV', 'TW', 'TZ', 'UA', 'UG', 'UM', 'US', 'UY', 'UZ', 'VA', 'VC', 'VE', 'VG', 'VI', 'VN', 'VU', 'WF', 'WS', 'YE', 'YT', 'ZA', 'ZM', 'ZW']}"
+    },
+    {
+      "slot": "2026-12-29 16:00",
+      "source_id": "cOUtUhIIjK0",
+      "source_title": "1967-68 ΑΕΚ-ΠΑΝΑΘΗΝΑΙΚΟΣ 79-68",
+      "title": "ΝΤΕΡΜΠΙ ΑΠΟ ΤΑ ΠΑΛΙΑ! 🔥 ΑΕΚ – ΠΑΝΑΘΗΝΑΪΚΟΣ 79-68 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/eF9irzfzNKA",
+      "yt_id": "eF9irzfzNKA",
+      "yt_uploaded": "2026-12-29T14:02:59.163475+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhiP2PHRkIO/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4062879932068700289",
+      "facebook": "https://www.facebook.com/reel/1571324044809891/",
       "errors": []
     }
   ]
