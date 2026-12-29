@@ -125,7 +125,8 @@
     "wm9U_fp0pSY",
     "LBvsmQNJEns",
     "--f6Re11ESw",
-    "4HGlJQvgFH8"
+    "4HGlJQvgFH8",
+    "Rzzbohy5MeQ"
   ],
   "log": [
     {
@@ -2831,7 +2832,7 @@
       "youtube": "https://youtube.com/shorts/b-b7zntZkt4",
       "yt_id": "b-b7zntZkt4",
       "yt_uploaded": "2026-12-29T08:01:24.299790+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-9MfAXFSBlsU-5-v2",
@@ -2843,7 +2844,22 @@
       "youtube": "https://youtube.com/shorts/R_Kjv3R3aL0",
       "yt_id": "R_Kjv3R3aL0",
       "yt_uploaded": "2026-12-29T08:11:28.287086+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-29 11:30",
+      "source_id": "Rzzbohy5MeQ",
+      "source_title": "Αρης - Παοκ  77-69  26/2/83  (Λαρισα)",
+      "title": "ΝΤΕΡΜΠΙ ΑΠΟ ΤΑ ΠΑΛΙΑ! 🔥 ΑΡΗΣ – ΠΑΟΚ 77-69 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/cXjIuRCvp7c",
+      "yt_id": "cXjIuRCvp7c",
+      "yt_uploaded": "2026-12-29T09:37:25.565464+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhhxh24hZ-9/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4062746648115134828",
+      "facebook": "https://www.facebook.com/reel/1903845317307310/",
+      "errors": []
     }
   ]
 }
