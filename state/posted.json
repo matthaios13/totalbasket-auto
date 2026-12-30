@@ -128,7 +128,8 @@
     "4HGlJQvgFH8",
     "Rzzbohy5MeQ",
     "cOUtUhIIjK0",
-    "VAHHPGPxxr4"
+    "VAHHPGPxxr4",
+    "smXwTKpJHv4"
   ],
   "log": [
     {
@@ -2904,7 +2905,7 @@
       "youtube": "https://youtube.com/shorts/t1dnvf_08SA",
       "yt_id": "t1dnvf_08SA",
       "yt_uploaded": "2026-12-30T09:01:43.664028+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-9MfAXFSBlsU-7-v2",
@@ -2917,6 +2918,21 @@
       "yt_id": "HbrX2_qIMRA",
       "yt_uploaded": "2026-12-30T09:11:48.021124+00:00",
       "yt_state": "pending"
+    },
+    {
+      "slot": "2026-12-30 11:30",
+      "source_id": "smXwTKpJHv4",
+      "source_title": "2010-11 ΚΟΛΟΣΣΟΣ Ρ.-ΠΑΝΑΘΗΝΑΙΚΟΣ 62-84",
+      "title": "ΡΕΤΡΟ ΜΠΑΣΚΕΤ! 📼 ΚΟΛΟΣΣΟΣ ΡΟΔΟΥ – ΠΑΝΑΘΗΝΑΪΚΟΣ 62-84 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/BUxhuNmqMqI",
+      "yt_id": "BUxhuNmqMqI",
+      "yt_uploaded": "2026-12-30T09:30:29.478349+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhkVbRlhhFU/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4063467482491724585",
+      "facebook": "https://www.facebook.com/reel/1746363556868839/",
+      "errors": []
     }
   ]
 }
