@@ -2893,6 +2893,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4063029434025244377",
       "facebook": "https://www.facebook.com/reel/4465353170392196/",
       "errors": []
+    },
+    {
+      "slot": "show tota-9MfAXFSBlsU-6-v2",
+      "kind": "show_short",
+      "source_id": "show:tota-9MfAXFSBlsU-6-v2",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Πρίντεζης δίπλα στον Ολυμπιακό | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/t1dnvf_08SA",
+      "yt_id": "t1dnvf_08SA",
+      "yt_uploaded": "2026-12-30T09:01:43.664028+00:00",
+      "yt_state": "pending"
     }
   ]
 }
