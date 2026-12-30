@@ -129,7 +129,8 @@
     "Rzzbohy5MeQ",
     "cOUtUhIIjK0",
     "VAHHPGPxxr4",
-    "smXwTKpJHv4"
+    "smXwTKpJHv4",
+    "YOiGrz6mjCE"
   ],
   "log": [
     {
@@ -2917,7 +2918,7 @@
       "youtube": "https://youtube.com/shorts/HbrX2_qIMRA",
       "yt_id": "HbrX2_qIMRA",
       "yt_uploaded": "2026-12-30T09:11:48.021124+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "2026-12-30 11:30",
@@ -2928,10 +2929,25 @@
       "youtube": "https://youtube.com/shorts/BUxhuNmqMqI",
       "yt_id": "BUxhuNmqMqI",
       "yt_uploaded": "2026-12-30T09:30:29.478349+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhkVbRlhhFU/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4063467482491724585",
       "facebook": "https://www.facebook.com/reel/1746363556868839/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-30 16:00",
+      "source_id": "YOiGrz6mjCE",
+      "source_title": "1974-75 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΟΣΦΠ 63-61",
+      "title": "ΚΛΑΣΙΚΟ ΝΤΕΡΜΠΙ! 🏀 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΟΛΥΜΠΙΑΚΟΣ 63-61 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZCWtWrPZCBs",
+      "yt_id": "ZCWtWrPZCBs",
+      "yt_uploaded": "2026-12-30T14:00:30.046041+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhk0UoEunyv/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4063603306357117140",
+      "facebook": "https://www.facebook.com/reel/2150930918877412/",
       "errors": []
     }
   ]
