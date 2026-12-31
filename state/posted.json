@@ -132,7 +132,8 @@
     "smXwTKpJHv4",
     "YOiGrz6mjCE",
     "RQllrWIs_-g",
-    "tz6WmqwIYtI"
+    "tz6WmqwIYtI",
+    "0dmzpVeLYl0"
   ],
   "log": [
     {
@@ -3000,10 +3001,25 @@
       "youtube": "https://youtube.com/shorts/nRo_Y0R5XKE",
       "yt_id": "nRo_Y0R5XKE",
       "yt_uploaded": "2026-12-31T09:31:35.864232+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhm6WVeCSdh/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4064193292693299129",
       "facebook": "https://www.facebook.com/reel/1186529907695176/",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-31 16:00",
+      "source_id": "0dmzpVeLYl0",
+      "source_title": "AEK-OΛΥΜΠΙΑΚΟΣ 87-88   1989-90 εγκαινια Γ.Μοσχος",
+      "title": "ΘΗΣΑΥΡΟΣ ΑΠΟ ΤΟ 1989! 📼 ΑΕΚ – ΟΛΥΜΠΙΑΚΟΣ 87-88 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/4emeLZ0chak",
+      "yt_id": "4emeLZ0chak",
+      "yt_uploaded": "2026-12-31T14:00:26.871205+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhnZHVMx7d1/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4064328594936524697",
+      "facebook": "https://www.facebook.com/reel/1642632414285471/",
       "errors": []
     }
   ]
