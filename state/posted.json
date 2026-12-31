@@ -131,7 +131,8 @@
     "VAHHPGPxxr4",
     "smXwTKpJHv4",
     "YOiGrz6mjCE",
-    "RQllrWIs_-g"
+    "RQllrWIs_-g",
+    "tz6WmqwIYtI"
   ],
   "log": [
     {
@@ -2976,7 +2977,7 @@
       "youtube": "https://youtube.com/shorts/H4eDJ4ol4lM",
       "yt_id": "H4eDJ4ol4lM",
       "yt_uploaded": "2026-12-31T07:30:09.086981+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
     },
     {
       "slot": "show tota-ZpgyYflFXkE-6",
@@ -2988,7 +2989,22 @@
       "youtube": "https://youtube.com/shorts/dfEqNW7T1Xw",
       "yt_id": "dfEqNW7T1Xw",
       "yt_uploaded": "2026-12-31T07:40:31.162739+00:00",
-      "yt_state": "pending"
+      "yt_state": "public"
+    },
+    {
+      "slot": "2026-12-31 11:30",
+      "source_id": "tz6WmqwIYtI",
+      "source_title": "1997-98 ΠΑΝΑΘΗΝΑΙΚΟΣ-ΠΑΟΚ 63-55",
+      "title": "ΝΤΕΡΜΠΙ ΑΠΟ ΤΑ ΠΑΛΙΑ! 🔥 ΠΑΝΑΘΗΝΑΪΚΟΣ – ΠΑΟΚ 63-55 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/nRo_Y0R5XKE",
+      "yt_id": "nRo_Y0R5XKE",
+      "yt_uploaded": "2026-12-31T09:31:35.864232+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhm6WVeCSdh/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4064193292693299129",
+      "facebook": "https://www.facebook.com/reel/1186529907695176/",
+      "errors": []
     }
   ]
 }
