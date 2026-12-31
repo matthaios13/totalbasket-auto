@@ -2965,6 +2965,18 @@
       "story": "https://www.instagram.com/stories/totalbasketgr/4063754784478539920",
       "facebook": "https://www.facebook.com/reel/1169710032625766/",
       "errors": []
+    },
+    {
+      "slot": "show tota-9MfAXFSBlsU-8-v2",
+      "kind": "show_short",
+      "source_id": "show:tota-9MfAXFSBlsU-8-v2",
+      "source_title": "TOTAL EUROLEAGUE",
+      "title": "Λείπουν οι νέοι παίκτες από την Ευρώπη | TOTAL EUROLEAGUE #shorts",
+      "ok": false,
+      "youtube": "https://youtube.com/shorts/H4eDJ4ol4lM",
+      "yt_id": "H4eDJ4ol4lM",
+      "yt_uploaded": "2026-12-31T07:30:09.086981+00:00",
+      "yt_state": "pending"
     }
   ]
 }
