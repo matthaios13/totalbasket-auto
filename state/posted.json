@@ -135,7 +135,8 @@
     "tz6WmqwIYtI",
     "0dmzpVeLYl0",
     "Ub2XmugLmlc",
-    "EgDQG0OZJv8"
+    "EgDQG0OZJv8",
+    "a-Poeq41lAU"
   ],
   "log": [
     {
@@ -3048,10 +3049,25 @@
       "youtube": "https://youtube.com/shorts/HgQ2XCuWJMM",
       "yt_id": "HgQ2XCuWJMM",
       "yt_uploaded": "2027-01-01T09:30:24.021779+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhpfALIti_8/",
       "story": "https://www.instagram.com/stories/totalbasketgr/4064917084309689683",
       "facebook": "https://www.facebook.com/reel/1526562869569772/",
+      "errors": []
+    },
+    {
+      "slot": "2027-01-01 16:00",
+      "source_id": "a-Poeq41lAU",
+      "source_title": "ΑΕΚ-ΗΡΑΚΛΕΙΟ 92-70 Πρωταθλημα 1999-00",
+      "title": "ΘΥΜΑΣΑΙ ΑΥΤΟ ΤΟ ΜΑΤΣ; 📼 ΑΕΚ – ΗΡΑΚΛΕΙΟ 92-70 #totalbasket #shorts #basketball",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/pSZv9H4v-p0",
+      "yt_id": "pSZv9H4v-p0",
+      "yt_uploaded": "2027-01-01T14:00:26.561409+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhp957DtOsd/",
+      "story": "https://www.instagram.com/stories/totalbasketgr/4065052750982391777",
+      "facebook": "https://www.facebook.com/reel/2218729688726611/",
       "errors": []
     }
   ]
